@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+*.log
+.vscode/
+.idea/
+# Python / notebook junk if anyone explores the data
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

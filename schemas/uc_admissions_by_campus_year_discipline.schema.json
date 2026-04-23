@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sunnystrivepath/striveplan-data/main/schemas/uc_admissions_by_campus_year_discipline.schema.json",
+  "title": "UC Admissions by Campus × Year × Discipline",
+  "description": "One row per (UC campus, academic year, discipline group). Source: UC Information Center.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["campus_code", "year", "discipline_slug", "applicants", "admits", "enrolled", "admit_rate", "yield_rate"],
+    "additionalProperties": false,
+    "properties": {
+      "campus_code": {
+        "type": "string",
+        "enum": ["UCB", "UCLA", "UCSD", "UCD", "UCI", "UCSB", "UCSC", "UCR", "UCM"],
+        "description": "UC's own 3-letter code."
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 2019,
+        "description": "Academic year, e.g. 2025 means fall 2025 entering class."
+      },
+      "discipline_slug": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$",
+        "description": "snake_case of UC's published discipline label. Finalized list is seeded in /seeds/uc_disciplines.csv and frozen. Do not invent new slugs."
+      },
+      "applicants": { "type": "integer", "minimum": 0 },
+      "admits": { "type": "integer", "minimum": 0 },
+      "enrolled": { "type": "integer", "minimum": 0 },
+      "admit_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Decimal fraction (0.1432 = 14.32%). NEVER a percentage-form number."
+      },
+      "yield_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Decimal fraction."
+      }
+    }
+  }
+}

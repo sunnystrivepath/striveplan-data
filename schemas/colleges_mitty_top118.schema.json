@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sunnystrivepath/striveplan-data/main/schemas/colleges_mitty_top118.schema.json",
+  "title": "Mitty Top 118 Colleges — Canonical Seed",
+  "description": "118 colleges with ≥4 Mitty acceptances in the 2025 profile. Keyed by IPEDS UNITID. This is the canonical college list for StrivePlan.",
+  "type": "array",
+  "minItems": 118,
+  "maxItems": 118,
+  "items": {
+    "type": "object",
+    "required": ["ipeds_unitid", "name"],
+    "additionalProperties": false,
+    "properties": {
+      "ipeds_unitid": {
+        "type": "integer",
+        "minimum": 100000,
+        "maximum": 999999,
+        "description": "IPEDS 6-digit UNITID from NCES College Navigator."
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300,
+        "description": "Official college name as published by IPEDS."
+      },
+      "city": { "type": ["string", "null"] },
+      "state": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{2}$",
+        "description": "2-letter state abbreviation."
+      },
+      "url": {
+        "type": ["string", "null"],
+        "format": "uri"
+      },
+      "is_uc": {
+        "type": "boolean",
+        "description": "True if this is one of the 9 UC campuses. Perplexity can derive this from name matching; I'll verify on load."
+      }
+    }
+  }
+}

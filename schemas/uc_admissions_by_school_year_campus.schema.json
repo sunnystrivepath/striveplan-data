@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sunnystrivepath/striveplan-data/main/schemas/uc_admissions_by_school_year_campus.schema.json",
+  "title": "UC Admissions by Bay Area High School × Year × UC Campus",
+  "description": "One row per (Bay Area high school, academic year, UC campus). Source: UC Information Center, source-school data. Scope: Bay Area 9-county region, ≥20 annual UC applicants filter.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["nces_school_id", "campus_code", "year", "applicants", "admits", "enrolled", "admit_rate", "yield_rate"],
+    "additionalProperties": false,
+    "properties": {
+      "nces_school_id": {
+        "type": "string",
+        "pattern": "^[0-9]{11,12}$",
+        "description": "NCES 12-digit school ID. CCD for public + charter; PSS for private. Never invent."
+      },
+      "campus_code": {
+        "type": "string",
+        "enum": ["UCB", "UCLA", "UCSD", "UCD", "UCI", "UCSB", "UCSC", "UCR", "UCM"]
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 2019
+      },
+      "applicants": { "type": "integer", "minimum": 0 },
+      "admits": { "type": "integer", "minimum": 0 },
+      "enrolled": { "type": "integer", "minimum": 0 },
+      "admit_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Decimal fraction, not percentage."
+      },
+      "yield_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sunnystrivepath/striveplan-data/main/schemas/high_schools.schema.json",
+  "title": "High Schools — Reference Table",
+  "description": "One row per unique high school referenced in any uc_admissions_by_school_year_campus row. NCES-keyed.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["nces_school_id", "name", "city", "state", "fips_county_code", "school_type"],
+    "additionalProperties": false,
+    "properties": {
+      "nces_school_id": {
+        "type": "string",
+        "pattern": "^[0-9]{11,12}$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "city": {
+        "type": "string",
+        "minLength": 1
+      },
+      "state": {
+        "type": "string",
+        "enum": ["CA"],
+        "description": "Currently CA-only; expand enum when we add other states."
+      },
+      "fips_county_code": {
+        "type": "string",
+        "pattern": "^06[0-9]{3}$",
+        "description": "California FIPS county code, 5 digits starting with 06."
+      },
+      "school_type": {
+        "type": "string",
+        "enum": ["public", "private", "charter"]
+      },
+      "enrollment": {
+        "type": ["integer", "null"],
+        "minimum": 0,
+        "description": "Most-recent total enrollment; null if not reported."
+      }
+    }
+  }
+}

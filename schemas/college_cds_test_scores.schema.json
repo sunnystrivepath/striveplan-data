@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sunnystrivepath/striveplan-data/main/schemas/college_cds_test_scores.schema.json",
+  "title": "College SAT/ACT Submission Rates + Score Percentiles",
+  "description": "Per-college Common Data Set test-score data. Scope: Mitty Top 118 colleges.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["ipeds_unitid", "cds_year", "policy"],
+    "additionalProperties": false,
+    "properties": {
+      "ipeds_unitid": {
+        "type": "integer",
+        "minimum": 100000,
+        "maximum": 999999,
+        "description": "IPEDS 6-digit UNITID from NCES."
+      },
+      "cds_year": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}$",
+        "description": "CDS reporting year, e.g. '2024-25'."
+      },
+      "policy": {
+        "type": "string",
+        "enum": ["required", "test_optional", "test_blind", "test_flexible"]
+      },
+      "pct_submitting_sat": {
+        "type": ["number", "null"],
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Decimal fraction of enrolled students who submitted SAT scores."
+      },
+      "pct_submitting_act": {
+        "type": ["number", "null"],
+        "minimum": 0,
+        "maximum": 1
+      },
+      "sat_ebrw_p25": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "sat_ebrw_p50": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "sat_ebrw_p75": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "sat_math_p25": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "sat_math_p50": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "sat_math_p75": { "type": ["integer", "null"], "minimum": 200, "maximum": 800 },
+      "act_comp_p25": { "type": ["integer", "null"], "minimum": 1, "maximum": 36 },
+      "act_comp_p50": { "type": ["integer", "null"], "minimum": 1, "maximum": 36 },
+      "act_comp_p75": { "type": ["integer", "null"], "minimum": 1, "maximum": 36 }
+    }
+  }
+}
