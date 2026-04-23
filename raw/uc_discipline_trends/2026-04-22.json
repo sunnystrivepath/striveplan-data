@@ -1,0 +1,6659 @@
+[
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Architecture",
+    "applicants": 2865,
+    "admits": 222,
+    "enrolled": 123,
+    "admit_rate": 8.0,
+    "yield_rate": 55.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 8925,
+    "admits": 2256,
+    "enrolled": 992,
+    "admit_rate": 25.0,
+    "yield_rate": 44.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 7102,
+    "admits": 323,
+    "enrolled": 181,
+    "admit_rate": 5.0,
+    "yield_rate": 56.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 9750,
+    "admits": 629,
+    "enrolled": 396,
+    "admit_rate": 6.0,
+    "yield_rate": 63.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 25025,
+    "admits": 1788,
+    "enrolled": 1002,
+    "admit_rate": 7.0,
+    "yield_rate": 56.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 19316,
+    "admits": 3114,
+    "enrolled": 1161,
+    "admit_rate": 16.0,
+    "yield_rate": 37.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6498,
+    "admits": 835,
+    "enrolled": 321,
+    "admit_rate": 13.0,
+    "yield_rate": 38.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 12109,
+    "admits": 1993,
+    "enrolled": 945,
+    "admit_rate": 16.0,
+    "yield_rate": 47.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Public Admin",
+    "applicants": 278,
+    "admits": 39,
+    "enrolled": 16,
+    "admit_rate": 14.0,
+    "yield_rate": 41.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Public Health",
+    "applicants": 3415,
+    "admits": 74,
+    "enrolled": 30,
+    "admit_rate": 2.0,
+    "yield_rate": 41.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 20627,
+    "admits": 1758,
+    "enrolled": 788,
+    "admit_rate": 9.0,
+    "yield_rate": 45.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 10920,
+    "admits": 1329,
+    "enrolled": 733,
+    "admit_rate": 12.0,
+    "yield_rate": 55.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Architecture",
+    "applicants": 2939,
+    "admits": 211,
+    "enrolled": 102,
+    "admit_rate": 7.0,
+    "yield_rate": 48.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 8917,
+    "admits": 2052,
+    "enrolled": 854,
+    "admit_rate": 23.0,
+    "yield_rate": 42.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 8069,
+    "admits": 327,
+    "enrolled": 191,
+    "admit_rate": 4.0,
+    "yield_rate": 58.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 13437,
+    "admits": 515,
+    "enrolled": 343,
+    "admit_rate": 4.0,
+    "yield_rate": 67.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 21831,
+    "admits": 1698,
+    "enrolled": 906,
+    "admit_rate": 8.0,
+    "yield_rate": 53.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 16970,
+    "admits": 2998,
+    "enrolled": 1264,
+    "admit_rate": 18.0,
+    "yield_rate": 42.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6847,
+    "admits": 807,
+    "enrolled": 331,
+    "admit_rate": 12.0,
+    "yield_rate": 41.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 11487,
+    "admits": 1821,
+    "enrolled": 812,
+    "admit_rate": 16.0,
+    "yield_rate": 45.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Public Admin",
+    "applicants": 260,
+    "admits": 33,
+    "enrolled": 13,
+    "admit_rate": 13.0,
+    "yield_rate": 39.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Public Health",
+    "applicants": 2713,
+    "admits": 62,
+    "enrolled": 16,
+    "admit_rate": 2.0,
+    "yield_rate": 26.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 18816,
+    "admits": 1683,
+    "enrolled": 731,
+    "admit_rate": 9.0,
+    "yield_rate": 43.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 11956,
+    "admits": 1432,
+    "enrolled": 709,
+    "admit_rate": 12.0,
+    "yield_rate": 50.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Architecture",
+    "applicants": 2846,
+    "admits": 238,
+    "enrolled": 124,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 9523,
+    "admits": 2140,
+    "enrolled": 916,
+    "admit_rate": 22.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 9018,
+    "admits": 375,
+    "enrolled": 228,
+    "admit_rate": 4.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 26470,
+    "admits": 1893,
+    "enrolled": 942,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 20179,
+    "admits": 3302,
+    "enrolled": 1332,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6674,
+    "admits": 881,
+    "enrolled": 400,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 9882,
+    "admits": 1976,
+    "enrolled": 943,
+    "admit_rate": 20.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Public Admin",
+    "applicants": 342,
+    "admits": 57,
+    "enrolled": 27,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Public Health",
+    "applicants": 2615,
+    "admits": 122,
+    "enrolled": 39,
+    "admit_rate": 5.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 20493,
+    "admits": 1746,
+    "enrolled": 722,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 17867,
+    "admits": 1947,
+    "enrolled": 968,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Architecture",
+    "applicants": 2921,
+    "admits": 292,
+    "enrolled": 146,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 8892,
+    "admits": 1999,
+    "enrolled": 887,
+    "admit_rate": 22.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 7695,
+    "admits": 320,
+    "enrolled": 192,
+    "admit_rate": 4.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 26347,
+    "admits": 2012,
+    "enrolled": 993,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 13775,
+    "admits": 2582,
+    "enrolled": 1119,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6173,
+    "admits": 815,
+    "enrolled": 378,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 9820,
+    "admits": 1780,
+    "enrolled": 852,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Public Admin",
+    "applicants": 351,
+    "admits": 44,
+    "enrolled": 18,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Public Health",
+    "applicants": 2569,
+    "admits": 261,
+    "enrolled": 89,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 21782,
+    "admits": 1604,
+    "enrolled": 677,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 9360,
+    "admits": 504,
+    "enrolled": 243,
+    "admit_rate": 5.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2022,
+    "discipline": "Unknown",
+    "applicants": 18525,
+    "admits": 2309,
+    "enrolled": 1133,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Architecture",
+    "applicants": 2435,
+    "admits": 304,
+    "enrolled": 140,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 7293,
+    "admits": 1337,
+    "enrolled": 543,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 6178,
+    "admits": 842,
+    "enrolled": 499,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 22212,
+    "admits": 1860,
+    "enrolled": 890,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 12069,
+    "admits": 2965,
+    "enrolled": 1114,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5577,
+    "admits": 910,
+    "enrolled": 341,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10372,
+    "admits": 1769,
+    "enrolled": 748,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Public Admin",
+    "applicants": 328,
+    "admits": 62,
+    "enrolled": 35,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Public Health",
+    "applicants": 2198,
+    "admits": 405,
+    "enrolled": 133,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 18860,
+    "admits": 2086,
+    "enrolled": 831,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 8778,
+    "admits": 794,
+    "enrolled": 360,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 16535,
+    "admits": 2961,
+    "enrolled": 1297,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Architecture",
+    "applicants": 1661,
+    "admits": 343,
+    "enrolled": 140,
+    "admit_rate": 21.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 6125,
+    "admits": 1075,
+    "enrolled": 384,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 6442,
+    "admits": 1178,
+    "enrolled": 678,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 14927,
+    "admits": 1889,
+    "enrolled": 889,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 11319,
+    "admits": 3267,
+    "enrolled": 1122,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5206,
+    "admits": 843,
+    "enrolled": 315,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 8750,
+    "admits": 1603,
+    "enrolled": 563,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Public Admin",
+    "applicants": 282,
+    "admits": 42,
+    "enrolled": 20,
+    "admit_rate": 15.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Public Health",
+    "applicants": 2047,
+    "admits": 321,
+    "enrolled": 99,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 13490,
+    "admits": 2185,
+    "enrolled": 830,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 2172,
+    "admits": 308,
+    "enrolled": 137,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2020,
+    "discipline": "Unknown",
+    "applicants": 15643,
+    "admits": 2336,
+    "enrolled": 940,
+    "admit_rate": 15.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Architecture",
+    "applicants": 1530,
+    "admits": 263,
+    "enrolled": 107,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 5913,
+    "admits": 781,
+    "enrolled": 276,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 4195,
+    "admits": 1030,
+    "enrolled": 658,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 17258,
+    "admits": 1753,
+    "enrolled": 850,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 11715,
+    "admits": 2899,
+    "enrolled": 1108,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3509,
+    "admits": 658,
+    "enrolled": 331,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 8278,
+    "admits": 1508,
+    "enrolled": 643,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Public Admin",
+    "applicants": 210,
+    "admits": 22,
+    "enrolled": 9,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Public Health",
+    "applicants": 1373,
+    "admits": 265,
+    "enrolled": 91,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 12741,
+    "admits": 2060,
+    "enrolled": 934,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 3554,
+    "admits": 375,
+    "enrolled": 189,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCB",
+    "year": 2019,
+    "discipline": "Unknown",
+    "applicants": 17122,
+    "admits": 2663,
+    "enrolled": 1258,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Architecture",
+    "applicants": 262,
+    "admits": 118,
+    "enrolled": 20,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 5256,
+    "admits": 2176,
+    "enrolled": 448,
+    "admit_rate": 41.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 1432,
+    "admits": 576,
+    "enrolled": 122,
+    "admit_rate": 40.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 2963,
+    "admits": 911,
+    "enrolled": 127,
+    "admit_rate": 31.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Education",
+    "applicants": 465,
+    "admits": 161,
+    "enrolled": 50,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 14993,
+    "admits": 5084,
+    "enrolled": 832,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 18066,
+    "admits": 8154,
+    "enrolled": 2020,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Other Health Science",
+    "applicants": 395,
+    "admits": 156,
+    "enrolled": 36,
+    "admit_rate": 39.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3636,
+    "admits": 1416,
+    "enrolled": 298,
+    "admit_rate": 39.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5702,
+    "admits": 2748,
+    "enrolled": 371,
+    "admit_rate": 48.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 15549,
+    "admits": 5603,
+    "enrolled": 970,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 9374,
+    "admits": 3255,
+    "enrolled": 663,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Architecture",
+    "applicants": 241,
+    "admits": 109,
+    "enrolled": 22,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 4888,
+    "admits": 2518,
+    "enrolled": 469,
+    "admit_rate": 52.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 5715,
+    "admits": 1153,
+    "enrolled": 139,
+    "admit_rate": 20.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 4736,
+    "admits": 1066,
+    "enrolled": 132,
+    "admit_rate": 23.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Education",
+    "applicants": 301,
+    "admits": 120,
+    "enrolled": 26,
+    "admit_rate": 40.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 12279,
+    "admits": 5329,
+    "enrolled": 805,
+    "admit_rate": 43.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 17673,
+    "admits": 9506,
+    "enrolled": 2116,
+    "admit_rate": 54.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Other Health Science",
+    "applicants": 442,
+    "admits": 209,
+    "enrolled": 46,
+    "admit_rate": 47.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3938,
+    "admits": 1997,
+    "enrolled": 336,
+    "admit_rate": 51.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5757,
+    "admits": 3466,
+    "enrolled": 414,
+    "admit_rate": 60.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 13991,
+    "admits": 6668,
+    "enrolled": 944,
+    "admit_rate": 48.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 6942,
+    "admits": 3504,
+    "enrolled": 695,
+    "admit_rate": 50.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Architecture",
+    "applicants": 348,
+    "admits": 158,
+    "enrolled": 24,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 5363,
+    "admits": 2908,
+    "enrolled": 526,
+    "admit_rate": 54.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 1929,
+    "admits": 942,
+    "enrolled": 185,
+    "admit_rate": 49.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 4170,
+    "admits": 1106,
+    "enrolled": 153,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 381,
+    "admits": 155,
+    "enrolled": 33,
+    "admit_rate": 41.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 15981,
+    "admits": 6650,
+    "enrolled": 1025,
+    "admit_rate": 42.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 20069,
+    "admits": 10857,
+    "enrolled": 2332,
+    "admit_rate": 54.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Other Health Science",
+    "applicants": 435,
+    "admits": 250,
+    "enrolled": 50,
+    "admit_rate": 57.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4175,
+    "admits": 2054,
+    "enrolled": 328,
+    "admit_rate": 49.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5425,
+    "admits": 3933,
+    "enrolled": 643,
+    "admit_rate": 72.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Public Admin",
+    "applicants": 85,
+    "admits": 41,
+    "enrolled": 10,
+    "admit_rate": 48.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 18974,
+    "admits": 8371,
+    "enrolled": 1148,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 9801,
+    "admits": 5049,
+    "enrolled": 1025,
+    "admit_rate": 52.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Architecture",
+    "applicants": 480,
+    "admits": 196,
+    "enrolled": 31,
+    "admit_rate": 41.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 6070,
+    "admits": 2917,
+    "enrolled": 462,
+    "admit_rate": 48.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 2427,
+    "admits": 706,
+    "enrolled": 122,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 4913,
+    "admits": 1097,
+    "enrolled": 161,
+    "admit_rate": 22.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 394,
+    "admits": 126,
+    "enrolled": 29,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 17524,
+    "admits": 5402,
+    "enrolled": 855,
+    "admit_rate": 31.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 21153,
+    "admits": 9908,
+    "enrolled": 2203,
+    "admit_rate": 47.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Other Health Science",
+    "applicants": 494,
+    "admits": 193,
+    "enrolled": 50,
+    "admit_rate": 39.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5704,
+    "admits": 2133,
+    "enrolled": 399,
+    "admit_rate": 37.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 4975,
+    "admits": 2659,
+    "enrolled": 394,
+    "admit_rate": 53.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Public Admin",
+    "applicants": 91,
+    "admits": 48,
+    "enrolled": 13,
+    "admit_rate": 53.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 20549,
+    "admits": 6517,
+    "enrolled": 958,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 9974,
+    "admits": 3475,
+    "enrolled": 722,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Architecture",
+    "applicants": 513,
+    "admits": 222,
+    "enrolled": 40,
+    "admit_rate": 43.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 6712,
+    "admits": 3085,
+    "enrolled": 456,
+    "admit_rate": 46.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 2377,
+    "admits": 847,
+    "enrolled": 126,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 5256,
+    "admits": 989,
+    "enrolled": 118,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 403,
+    "admits": 141,
+    "enrolled": 32,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 17505,
+    "admits": 5941,
+    "enrolled": 898,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 21595,
+    "admits": 10836,
+    "enrolled": 2279,
+    "admit_rate": 50.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Other Health Science",
+    "applicants": 530,
+    "admits": 307,
+    "enrolled": 86,
+    "admit_rate": 58.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6170,
+    "admits": 2684,
+    "enrolled": 452,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5040,
+    "admits": 3021,
+    "enrolled": 474,
+    "admit_rate": 60.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Public Admin",
+    "applicants": 121,
+    "admits": 79,
+    "enrolled": 12,
+    "admit_rate": 65.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 20082,
+    "admits": 7608,
+    "enrolled": 951,
+    "admit_rate": 38.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 8334,
+    "admits": 3640,
+    "enrolled": 654,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Architecture",
+    "applicants": 601,
+    "admits": 166,
+    "enrolled": 19,
+    "admit_rate": 28.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 6766,
+    "admits": 3243,
+    "enrolled": 490,
+    "admit_rate": 48.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 2404,
+    "admits": 800,
+    "enrolled": 122,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 6950,
+    "admits": 1175,
+    "enrolled": 97,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 395,
+    "admits": 133,
+    "enrolled": 24,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 16933,
+    "admits": 6354,
+    "enrolled": 1020,
+    "admit_rate": 38.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 23020,
+    "admits": 11643,
+    "enrolled": 2381,
+    "admit_rate": 51.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Other Health Science",
+    "applicants": 555,
+    "admits": 321,
+    "enrolled": 60,
+    "admit_rate": 58.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 6625,
+    "admits": 2940,
+    "enrolled": 453,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5909,
+    "admits": 3476,
+    "enrolled": 534,
+    "admit_rate": 59.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Public Admin",
+    "applicants": 130,
+    "admits": 87,
+    "enrolled": 27,
+    "admit_rate": 67.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 20986,
+    "admits": 7592,
+    "enrolled": 904,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 7590,
+    "admits": 3423,
+    "enrolled": 636,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Architecture",
+    "applicants": 526,
+    "admits": 130,
+    "enrolled": 12,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 6530,
+    "admits": 3437,
+    "enrolled": 391,
+    "admit_rate": 53.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 9308,
+    "admits": 2426,
+    "enrolled": 325,
+    "admit_rate": 26.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 4893,
+    "admits": 946,
+    "enrolled": 74,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 354,
+    "admits": 185,
+    "enrolled": 37,
+    "admit_rate": 52.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 17866,
+    "admits": 6935,
+    "enrolled": 813,
+    "admit_rate": 39.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 25418,
+    "admits": 12732,
+    "enrolled": 2527,
+    "admit_rate": 50.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Other Health Science",
+    "applicants": 533,
+    "admits": 309,
+    "enrolled": 57,
+    "admit_rate": 58.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5808,
+    "admits": 2871,
+    "enrolled": 398,
+    "admit_rate": 49.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 6245,
+    "admits": 3758,
+    "enrolled": 434,
+    "admit_rate": 60.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Public Admin",
+    "applicants": 118,
+    "admits": 90,
+    "enrolled": 15,
+    "admit_rate": 76.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 18584,
+    "admits": 8775,
+    "enrolled": 1219,
+    "admit_rate": 47.0
+  },
+  {
+    "campus": "UCD",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 6805,
+    "admits": 3079,
+    "enrolled": 503,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 6328,
+    "admits": 1622,
+    "enrolled": 304,
+    "admit_rate": 26.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 10286,
+    "admits": 1414,
+    "enrolled": 316,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 5773,
+    "admits": 724,
+    "enrolled": 137,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Education",
+    "applicants": 2409,
+    "admits": 523,
+    "enrolled": 137,
+    "admit_rate": 22.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 13253,
+    "admits": 3576,
+    "enrolled": 901,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 13389,
+    "admits": 4065,
+    "enrolled": 1053,
+    "admit_rate": 30.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Nursing",
+    "applicants": 3051,
+    "admits": 52,
+    "enrolled": 33,
+    "admit_rate": 2.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 2559,
+    "admits": 754,
+    "enrolled": 118,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Pharmacy",
+    "applicants": 1107,
+    "admits": 478,
+    "enrolled": 189,
+    "admit_rate": 43.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5857,
+    "admits": 2274,
+    "enrolled": 383,
+    "admit_rate": 39.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Public Health",
+    "applicants": 1845,
+    "admits": 610,
+    "enrolled": 223,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 15012,
+    "admits": 4114,
+    "enrolled": 980,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 14696,
+    "admits": 5154,
+    "enrolled": 1295,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 6314,
+    "admits": 1732,
+    "enrolled": 340,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 11314,
+    "admits": 1800,
+    "enrolled": 291,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 6784,
+    "admits": 1391,
+    "enrolled": 311,
+    "admit_rate": 21.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Education",
+    "applicants": 1416,
+    "admits": 383,
+    "enrolled": 101,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 11513,
+    "admits": 3662,
+    "enrolled": 573,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 13930,
+    "admits": 4645,
+    "enrolled": 849,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Nursing",
+    "applicants": 4883,
+    "admits": 78,
+    "enrolled": 30,
+    "admit_rate": 2.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3240,
+    "admits": 1068,
+    "enrolled": 137,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Pharmacy",
+    "applicants": 920,
+    "admits": 410,
+    "enrolled": 129,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5793,
+    "admits": 2547,
+    "enrolled": 419,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Public Health",
+    "applicants": 1993,
+    "admits": 717,
+    "enrolled": 190,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 16532,
+    "admits": 4835,
+    "enrolled": 922,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 11911,
+    "admits": 5362,
+    "enrolled": 1334,
+    "admit_rate": 45.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 6637,
+    "admits": 2163,
+    "enrolled": 391,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 13764,
+    "admits": 2388,
+    "enrolled": 477,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 6131,
+    "admits": 499,
+    "enrolled": 151,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 1909,
+    "admits": 536,
+    "enrolled": 139,
+    "admit_rate": 28.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 12436,
+    "admits": 3963,
+    "enrolled": 761,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 15096,
+    "admits": 5145,
+    "enrolled": 1053,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Nursing",
+    "applicants": 5192,
+    "admits": 82,
+    "enrolled": 46,
+    "admit_rate": 2.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3125,
+    "admits": 1054,
+    "enrolled": 184,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Pharmacy",
+    "applicants": 1084,
+    "admits": 558,
+    "enrolled": 175,
+    "admit_rate": 51.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5634,
+    "admits": 1940,
+    "enrolled": 360,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Public Health",
+    "applicants": 2209,
+    "admits": 741,
+    "enrolled": 179,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 18007,
+    "admits": 5253,
+    "enrolled": 1138,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 14090,
+    "admits": 5731,
+    "enrolled": 1183,
+    "admit_rate": 41.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 7369,
+    "admits": 1785,
+    "enrolled": 348,
+    "admit_rate": 24.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 15537,
+    "admits": 1553,
+    "enrolled": 311,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 8435,
+    "admits": 585,
+    "enrolled": 128,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 2016,
+    "admits": 417,
+    "enrolled": 113,
+    "admit_rate": 21.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 13944,
+    "admits": 3502,
+    "enrolled": 729,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 15436,
+    "admits": 3879,
+    "enrolled": 736,
+    "admit_rate": 25.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Nursing",
+    "applicants": 5864,
+    "admits": 75,
+    "enrolled": 33,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3710,
+    "admits": 775,
+    "enrolled": 139,
+    "admit_rate": 21.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Pharmacy",
+    "applicants": 1522,
+    "admits": 441,
+    "enrolled": 153,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5698,
+    "admits": 2104,
+    "enrolled": 392,
+    "admit_rate": 37.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Public Health",
+    "applicants": 2620,
+    "admits": 878,
+    "enrolled": 285,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 20366,
+    "admits": 4090,
+    "enrolled": 938,
+    "admit_rate": 20.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 14106,
+    "admits": 4931,
+    "enrolled": 1276,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 7740,
+    "admits": 2070,
+    "enrolled": 344,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 15739,
+    "admits": 2030,
+    "enrolled": 350,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 10071,
+    "admits": 1702,
+    "enrolled": 362,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 1989,
+    "admits": 521,
+    "enrolled": 132,
+    "admit_rate": 26.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 17832,
+    "admits": 5071,
+    "enrolled": 1195,
+    "admit_rate": 28.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 15624,
+    "admits": 4938,
+    "enrolled": 843,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Nursing",
+    "applicants": 5870,
+    "admits": 70,
+    "enrolled": 34,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4548,
+    "admits": 1491,
+    "enrolled": 266,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Pharmacy",
+    "applicants": 1518,
+    "admits": 448,
+    "enrolled": 161,
+    "admit_rate": 30.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 5648,
+    "admits": 2296,
+    "enrolled": 382,
+    "admit_rate": 41.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Public Health",
+    "applicants": 2995,
+    "admits": 1092,
+    "enrolled": 347,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 20337,
+    "admits": 5285,
+    "enrolled": 1021,
+    "admit_rate": 26.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 11190,
+    "admits": 3942,
+    "enrolled": 1359,
+    "admit_rate": 35.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 7326,
+    "admits": 2608,
+    "enrolled": 436,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 16133,
+    "admits": 2035,
+    "enrolled": 274,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 9187,
+    "admits": 1874,
+    "enrolled": 355,
+    "admit_rate": 20.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 1918,
+    "admits": 682,
+    "enrolled": 144,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 19342,
+    "admits": 5446,
+    "enrolled": 1106,
+    "admit_rate": 28.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 16979,
+    "admits": 5706,
+    "enrolled": 911,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Nursing",
+    "applicants": 5885,
+    "admits": 65,
+    "enrolled": 33,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4838,
+    "admits": 1500,
+    "enrolled": 188,
+    "admit_rate": 31.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Pharmacy",
+    "applicants": 1487,
+    "admits": 598,
+    "enrolled": 175,
+    "admit_rate": 40.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 6300,
+    "admits": 2785,
+    "enrolled": 403,
+    "admit_rate": 44.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Public Health",
+    "applicants": 3119,
+    "admits": 1319,
+    "enrolled": 299,
+    "admit_rate": 42.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 20159,
+    "admits": 5859,
+    "enrolled": 928,
+    "admit_rate": 29.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 10026,
+    "admits": 4568,
+    "enrolled": 1484,
+    "admit_rate": 46.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 7179,
+    "admits": 2454,
+    "enrolled": 398,
+    "admit_rate": 34.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 17907,
+    "admits": 2893,
+    "enrolled": 352,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 6794,
+    "admits": 1874,
+    "enrolled": 311,
+    "admit_rate": 28.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 2018,
+    "admits": 721,
+    "enrolled": 138,
+    "admit_rate": 36.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 20276,
+    "admits": 5387,
+    "enrolled": 1025,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 18556,
+    "admits": 5620,
+    "enrolled": 888,
+    "admit_rate": 30.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Nursing",
+    "applicants": 7079,
+    "admits": 57,
+    "enrolled": 39,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4376,
+    "admits": 1424,
+    "enrolled": 169,
+    "admit_rate": 33.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Pharmacy",
+    "applicants": 1419,
+    "admits": 700,
+    "enrolled": 211,
+    "admit_rate": 49.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 6811,
+    "admits": 3739,
+    "enrolled": 576,
+    "admit_rate": 55.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Public Health",
+    "applicants": 3164,
+    "admits": 1159,
+    "enrolled": 273,
+    "admit_rate": 37.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 20261,
+    "admits": 6409,
+    "enrolled": 1054,
+    "admit_rate": 32.0
+  },
+  {
+    "campus": "UCI",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 8383,
+    "admits": 3221,
+    "enrolled": 989,
+    "admit_rate": 38.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 14569,
+    "admits": 1295,
+    "enrolled": 665,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 13196,
+    "admits": 1146,
+    "enrolled": 570,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 6803,
+    "admits": 498,
+    "enrolled": 138,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 1244,
+    "admits": 98,
+    "enrolled": 57,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 23911,
+    "admits": 1591,
+    "enrolled": 647,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 23700,
+    "admits": 3121,
+    "enrolled": 1657,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Nursing",
+    "applicants": 5668,
+    "admits": 31,
+    "enrolled": 29,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Other Health Science",
+    "applicants": 2886,
+    "admits": 303,
+    "enrolled": 169,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4579,
+    "admits": 613,
+    "enrolled": 303,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 12894,
+    "admits": 1895,
+    "enrolled": 769,
+    "admit_rate": 15.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Public Admin",
+    "applicants": 876,
+    "admits": 127,
+    "enrolled": 46,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 24248,
+    "admits": 2220,
+    "enrolled": 1141,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 10486,
+    "admits": 721,
+    "enrolled": 360,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 15133,
+    "admits": 1244,
+    "enrolled": 630,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 13634,
+    "admits": 1110,
+    "enrolled": 555,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 10530,
+    "admits": 435,
+    "enrolled": 143,
+    "admit_rate": 4.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 1265,
+    "admits": 79,
+    "enrolled": 53,
+    "admit_rate": 6.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 22301,
+    "admits": 1329,
+    "enrolled": 587,
+    "admit_rate": 6.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 23472,
+    "admits": 3092,
+    "enrolled": 1691,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Nursing",
+    "applicants": 5790,
+    "admits": 55,
+    "enrolled": 40,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Other Health Science",
+    "applicants": 2470,
+    "admits": 285,
+    "enrolled": 140,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4591,
+    "admits": 597,
+    "enrolled": 294,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 12316,
+    "admits": 1844,
+    "enrolled": 823,
+    "admit_rate": 15.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Public Admin",
+    "applicants": 826,
+    "admits": 117,
+    "enrolled": 52,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 23884,
+    "admits": 2234,
+    "enrolled": 1166,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 10059,
+    "admits": 693,
+    "enrolled": 436,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 15640,
+    "admits": 1301,
+    "enrolled": 714,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 13725,
+    "admits": 1166,
+    "enrolled": 618,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 11938,
+    "admits": 368,
+    "enrolled": 134,
+    "admit_rate": 3.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 1084,
+    "admits": 105,
+    "enrolled": 67,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 20989,
+    "admits": 1263,
+    "enrolled": 579,
+    "admit_rate": 6.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 23166,
+    "admits": 2891,
+    "enrolled": 1594,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Nursing",
+    "applicants": 5906,
+    "admits": 48,
+    "enrolled": 38,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5253,
+    "admits": 651,
+    "enrolled": 338,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 11069,
+    "admits": 1543,
+    "enrolled": 667,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Public Admin",
+    "applicants": 941,
+    "admits": 122,
+    "enrolled": 62,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 24562,
+    "admits": 2430,
+    "enrolled": 1277,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 11629,
+    "admits": 848,
+    "enrolled": 497,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 14276,
+    "admits": 934,
+    "enrolled": 443,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 14757,
+    "admits": 1165,
+    "enrolled": 626,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 11972,
+    "admits": 460,
+    "enrolled": 168,
+    "admit_rate": 4.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 980,
+    "admits": 67,
+    "enrolled": 34,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 20451,
+    "admits": 1357,
+    "enrolled": 573,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 24015,
+    "admits": 3063,
+    "enrolled": 1716,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Nursing",
+    "applicants": 6023,
+    "admits": 50,
+    "enrolled": 43,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5003,
+    "admits": 675,
+    "enrolled": 342,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10554,
+    "admits": 1374,
+    "enrolled": 530,
+    "admit_rate": 13.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Public Admin",
+    "applicants": 737,
+    "admits": 88,
+    "enrolled": 39,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 26098,
+    "admits": 2433,
+    "enrolled": 1263,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 14013,
+    "admits": 1009,
+    "enrolled": 583,
+    "admit_rate": 7.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2022,
+    "discipline": "Unknown",
+    "applicants": 922,
+    "admits": 169,
+    "enrolled": 102,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 13495,
+    "admits": 1072,
+    "enrolled": 473,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 12819,
+    "admits": 1213,
+    "enrolled": 485,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 9792,
+    "admits": 529,
+    "enrolled": 152,
+    "admit_rate": 5.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 856,
+    "admits": 54,
+    "enrolled": 29,
+    "admit_rate": 6.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 18750,
+    "admits": 1768,
+    "enrolled": 628,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 23420,
+    "admits": 3669,
+    "enrolled": 1780,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Nursing",
+    "applicants": 5429,
+    "admits": 50,
+    "enrolled": 46,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4400,
+    "admits": 714,
+    "enrolled": 310,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10397,
+    "admits": 1674,
+    "enrolled": 633,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Public Admin",
+    "applicants": 747,
+    "admits": 105,
+    "enrolled": 48,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 24414,
+    "admits": 2716,
+    "enrolled": 1240,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 14024,
+    "admits": 1286,
+    "enrolled": 655,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 939,
+    "admits": 178,
+    "enrolled": 105,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 11570,
+    "admits": 1158,
+    "enrolled": 479,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 7651,
+    "admits": 1139,
+    "enrolled": 445,
+    "admit_rate": 15.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 7644,
+    "admits": 634,
+    "enrolled": 118,
+    "admit_rate": 8.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 15298,
+    "admits": 1886,
+    "enrolled": 592,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 18532,
+    "admits": 3686,
+    "enrolled": 1666,
+    "admit_rate": 20.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Nursing",
+    "applicants": 3544,
+    "admits": 50,
+    "enrolled": 42,
+    "admit_rate": 1.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4294,
+    "admits": 817,
+    "enrolled": 350,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10294,
+    "admits": 2113,
+    "enrolled": 771,
+    "admit_rate": 21.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Public Admin",
+    "applicants": 725,
+    "admits": 140,
+    "enrolled": 57,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 18704,
+    "admits": 2642,
+    "enrolled": 1154,
+    "admit_rate": 14.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 10185,
+    "admits": 1220,
+    "enrolled": 615,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2020,
+    "discipline": "Unknown",
+    "applicants": 429,
+    "admits": 117,
+    "enrolled": 97,
+    "admit_rate": 27.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 12052,
+    "admits": 1086,
+    "enrolled": 551,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 8032,
+    "admits": 877,
+    "enrolled": 328,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 7514,
+    "admits": 648,
+    "enrolled": 140,
+    "admit_rate": 9.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 15601,
+    "admits": 1663,
+    "enrolled": 571,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 18944,
+    "admits": 3237,
+    "enrolled": 1563,
+    "admit_rate": 17.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Nursing",
+    "applicants": 3252,
+    "admits": 53,
+    "enrolled": 40,
+    "admit_rate": 2.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 2989,
+    "admits": 529,
+    "enrolled": 240,
+    "admit_rate": 18.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 9455,
+    "admits": 1752,
+    "enrolled": 695,
+    "admit_rate": 19.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Public Admin",
+    "applicants": 596,
+    "admits": 97,
+    "enrolled": 50,
+    "admit_rate": 16.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 17735,
+    "admits": 2139,
+    "enrolled": 950,
+    "admit_rate": 12.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 15041,
+    "admits": 1628,
+    "enrolled": 784,
+    "admit_rate": 11.0
+  },
+  {
+    "campus": "UCLA",
+    "year": 2019,
+    "discipline": "Unknown",
+    "applicants": 110,
+    "admits": 11,
+    "enrolled": 8,
+    "admit_rate": 10.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 1277,
+    "admits": 834,
+    "enrolled": 77,
+    "admit_rate": 65.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 1729,
+    "admits": 1254,
+    "enrolled": 113,
+    "admit_rate": 73.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 5115,
+    "admits": 3894,
+    "enrolled": 547,
+    "admit_rate": 76.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 4222,
+    "admits": 3324,
+    "enrolled": 422,
+    "admit_rate": 79.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 297,
+    "admits": 251,
+    "enrolled": 36,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 1811,
+    "admits": 1440,
+    "enrolled": 148,
+    "admit_rate": 80.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Public Health",
+    "applicants": 760,
+    "admits": 504,
+    "enrolled": 35,
+    "admit_rate": 66.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 5317,
+    "admits": 3683,
+    "enrolled": 411,
+    "admit_rate": 69.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 4896,
+    "admits": 3110,
+    "enrolled": 316,
+    "admit_rate": 64.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 1406,
+    "admits": 1104,
+    "enrolled": 68,
+    "admit_rate": 79.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 3070,
+    "admits": 2497,
+    "enrolled": 162,
+    "admit_rate": 81.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 5220,
+    "admits": 4583,
+    "enrolled": 490,
+    "admit_rate": 88.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 4622,
+    "admits": 4128,
+    "enrolled": 421,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 337,
+    "admits": 301,
+    "enrolled": 15,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 1644,
+    "admits": 1406,
+    "enrolled": 119,
+    "admit_rate": 86.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Public Health",
+    "applicants": 1317,
+    "admits": 1092,
+    "enrolled": 72,
+    "admit_rate": 83.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 5228,
+    "admits": 4423,
+    "enrolled": 406,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 3079,
+    "admits": 2448,
+    "enrolled": 198,
+    "admit_rate": 80.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 990,
+    "admits": 830,
+    "enrolled": 53,
+    "admit_rate": 84.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 2455,
+    "admits": 2068,
+    "enrolled": 166,
+    "admit_rate": 84.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 6106,
+    "admits": 5439,
+    "enrolled": 671,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 1806,
+    "admits": 1638,
+    "enrolled": 163,
+    "admit_rate": 91.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 114,
+    "admits": 102,
+    "enrolled": 11,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 789,
+    "admits": 694,
+    "enrolled": 74,
+    "admit_rate": 88.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Public Health",
+    "applicants": 895,
+    "admits": 774,
+    "enrolled": 68,
+    "admit_rate": 86.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 5650,
+    "admits": 4793,
+    "enrolled": 479,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 3080,
+    "admits": 2490,
+    "enrolled": 201,
+    "admit_rate": 81.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 5908,
+    "admits": 5241,
+    "enrolled": 524,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 842,
+    "admits": 747,
+    "enrolled": 60,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 3980,
+    "admits": 3391,
+    "enrolled": 220,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 6364,
+    "admits": 5848,
+    "enrolled": 753,
+    "admit_rate": 92.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 4354,
+    "admits": 4064,
+    "enrolled": 422,
+    "admit_rate": 93.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 383,
+    "admits": 363,
+    "enrolled": 24,
+    "admit_rate": 95.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2639,
+    "admits": 2362,
+    "enrolled": 191,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Public Health",
+    "applicants": 1347,
+    "admits": 1210,
+    "enrolled": 81,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 5303,
+    "admits": 4707,
+    "enrolled": 348,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 3551,
+    "admits": 3083,
+    "enrolled": 220,
+    "admit_rate": 87.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2022,
+    "discipline": "Unknown",
+    "applicants": 1157,
+    "admits": 991,
+    "enrolled": 73,
+    "admit_rate": 86.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 816,
+    "admits": 695,
+    "enrolled": 41,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 2983,
+    "admits": 2504,
+    "enrolled": 135,
+    "admit_rate": 84.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 6481,
+    "admits": 5851,
+    "enrolled": 628,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 4081,
+    "admits": 3712,
+    "enrolled": 339,
+    "admit_rate": 91.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 319,
+    "admits": 301,
+    "enrolled": 16,
+    "admit_rate": 94.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2664,
+    "admits": 2301,
+    "enrolled": 171,
+    "admit_rate": 86.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Public Health",
+    "applicants": 1008,
+    "admits": 861,
+    "enrolled": 50,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 4851,
+    "admits": 4132,
+    "enrolled": 304,
+    "admit_rate": 85.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 6470,
+    "admits": 5802,
+    "enrolled": 705,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2023,
+    "discipline": "Unknown",
+    "applicants": 559,
+    "admits": 439,
+    "enrolled": 27,
+    "admit_rate": 79.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 1451,
+    "admits": 1241,
+    "enrolled": 54,
+    "admit_rate": 86.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 3140,
+    "admits": 2788,
+    "enrolled": 140,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 6429,
+    "admits": 5990,
+    "enrolled": 563,
+    "admit_rate": 93.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 4030,
+    "admits": 3769,
+    "enrolled": 284,
+    "admit_rate": 94.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 980,
+    "admits": 932,
+    "enrolled": 41,
+    "admit_rate": 95.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3346,
+    "admits": 3013,
+    "enrolled": 208,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Public Health",
+    "applicants": 1856,
+    "admits": 1654,
+    "enrolled": 91,
+    "admit_rate": 89.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 5509,
+    "admits": 4836,
+    "enrolled": 245,
+    "admit_rate": 88.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 5187,
+    "admits": 4683,
+    "enrolled": 467,
+    "admit_rate": 90.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 1625,
+    "admits": 1476,
+    "enrolled": 47,
+    "admit_rate": 91.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 3674,
+    "admits": 3382,
+    "enrolled": 123,
+    "admit_rate": 92.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 11565,
+    "admits": 11206,
+    "enrolled": 603,
+    "admit_rate": 97.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 10012,
+    "admits": 9646,
+    "enrolled": 438,
+    "admit_rate": 96.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3176,
+    "admits": 2909,
+    "enrolled": 75,
+    "admit_rate": 92.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3227,
+    "admits": 3008,
+    "enrolled": 97,
+    "admit_rate": 93.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Public Health",
+    "applicants": 2452,
+    "admits": 2313,
+    "enrolled": 91,
+    "admit_rate": 94.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 8622,
+    "admits": 8049,
+    "enrolled": 249,
+    "admit_rate": 93.0
+  },
+  {
+    "campus": "UCM",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 5013,
+    "admits": 4576,
+    "enrolled": 259,
+    "admit_rate": 91.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 4949,
+    "admits": 3221,
+    "enrolled": 457,
+    "admit_rate": 65.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 2940,
+    "admits": 2212,
+    "enrolled": 522,
+    "admit_rate": 75.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 3297,
+    "admits": 2178,
+    "enrolled": 195,
+    "admit_rate": 66.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Education",
+    "applicants": 953,
+    "admits": 588,
+    "enrolled": 88,
+    "admit_rate": 62.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 5353,
+    "admits": 3358,
+    "enrolled": 478,
+    "admit_rate": 63.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 10855,
+    "admits": 7846,
+    "enrolled": 1359,
+    "admit_rate": 72.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 232,
+    "admits": 188,
+    "enrolled": 29,
+    "admit_rate": 81.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2658,
+    "admits": 1957,
+    "enrolled": 253,
+    "admit_rate": 74.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Public Admin",
+    "applicants": 494,
+    "admits": 360,
+    "enrolled": 66,
+    "admit_rate": 73.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 12405,
+    "admits": 7148,
+    "enrolled": 965,
+    "admit_rate": 58.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 5297,
+    "admits": 3457,
+    "enrolled": 436,
+    "admit_rate": 65.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2020,
+    "discipline": "Unknown",
+    "applicants": 9,
+    "admits": 9,
+    "enrolled": 9,
+    "admit_rate": 100.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 5046,
+    "admits": 2741,
+    "enrolled": 455,
+    "admit_rate": 54.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 2938,
+    "admits": 1949,
+    "enrolled": 399,
+    "admit_rate": 66.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 3833,
+    "admits": 1994,
+    "enrolled": 321,
+    "admit_rate": 52.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Education",
+    "applicants": 866,
+    "admits": 362,
+    "enrolled": 63,
+    "admit_rate": 42.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 5691,
+    "admits": 3112,
+    "enrolled": 500,
+    "admit_rate": 55.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 10886,
+    "admits": 6704,
+    "enrolled": 1276,
+    "admit_rate": 62.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 178,
+    "admits": 131,
+    "enrolled": 18,
+    "admit_rate": 74.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2143,
+    "admits": 1410,
+    "enrolled": 207,
+    "admit_rate": 66.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Public Admin",
+    "applicants": 478,
+    "admits": 271,
+    "enrolled": 43,
+    "admit_rate": 57.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 10527,
+    "admits": 6024,
+    "enrolled": 1049,
+    "admit_rate": 57.0
+  },
+  {
+    "campus": "UCR",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 6930,
+    "admits": 3286,
+    "enrolled": 446,
+    "admit_rate": 47.0
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 8575,
+    "admits": 2234,
+    "admit_rate": 0.26,
+    "enrolled": 379
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 365,
+    "admits": 164,
+    "admit_rate": 0.45,
+    "enrolled": 42
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 6573,
+    "admits": 848,
+    "admit_rate": 0.13,
+    "enrolled": 93
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 8755,
+    "admits": 1720,
+    "admit_rate": 0.2,
+    "enrolled": 250
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 18542,
+    "admits": 6122,
+    "admit_rate": 0.33,
+    "enrolled": 1117
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4154,
+    "admits": 1079,
+    "admit_rate": 0.26,
+    "enrolled": 236
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10419,
+    "admits": 4645,
+    "admit_rate": 0.45,
+    "enrolled": 958
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 23970,
+    "admits": 7107,
+    "admit_rate": 0.3,
+    "enrolled": 1275
+  },
+  {
+    "campus": "UCSB",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 12093,
+    "admits": 3707,
+    "admit_rate": 0.31,
+    "enrolled": 585
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 7900,
+    "admits": 2598,
+    "admit_rate": 0.33,
+    "enrolled": 377
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 363,
+    "admits": 186,
+    "admit_rate": 0.51,
+    "enrolled": 40
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 6081,
+    "admits": 1158,
+    "admit_rate": 0.19,
+    "enrolled": 104
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 7627,
+    "admits": 2145,
+    "admit_rate": 0.28,
+    "enrolled": 241
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 19469,
+    "admits": 8011,
+    "admit_rate": 0.41,
+    "enrolled": 1190
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4807,
+    "admits": 1501,
+    "admit_rate": 0.31,
+    "enrolled": 270
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10529,
+    "admits": 5354,
+    "admit_rate": 0.51,
+    "enrolled": 792
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 23578,
+    "admits": 8964,
+    "admit_rate": 0.38,
+    "enrolled": 1380
+  },
+  {
+    "campus": "UCSB",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 10607,
+    "admits": 3467,
+    "admit_rate": 0.33,
+    "enrolled": 453
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 10156,
+    "admits": 2642,
+    "admit_rate": 0.26,
+    "enrolled": 369
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 310,
+    "admits": 116,
+    "admit_rate": 0.37,
+    "enrolled": 39
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 8397,
+    "admits": 1273,
+    "admit_rate": 0.15,
+    "enrolled": 198
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 9390,
+    "admits": 2023,
+    "admit_rate": 0.22,
+    "enrolled": 256
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 20235,
+    "admits": 7024,
+    "admit_rate": 0.35,
+    "enrolled": 1077
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4960,
+    "admits": 1150,
+    "admit_rate": 0.23,
+    "enrolled": 221
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10782,
+    "admits": 4559,
+    "admit_rate": 0.42,
+    "enrolled": 823
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 30647,
+    "admits": 8859,
+    "admit_rate": 0.29,
+    "enrolled": 1448
+  },
+  {
+    "campus": "UCSB",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 10754,
+    "admits": 3177,
+    "admit_rate": 0.3,
+    "enrolled": 467
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 11201,
+    "admits": 2491,
+    "admit_rate": 0.22,
+    "enrolled": 331
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 312,
+    "admits": 97,
+    "admit_rate": 0.31,
+    "enrolled": 27
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 9580,
+    "admits": 834,
+    "admit_rate": 0.09,
+    "enrolled": 128
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 9856,
+    "admits": 1936,
+    "admit_rate": 0.2,
+    "enrolled": 283
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 20595,
+    "admits": 6562,
+    "admit_rate": 0.32,
+    "enrolled": 1144
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 4940,
+    "admits": 1000,
+    "admit_rate": 0.2,
+    "enrolled": 207
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 11242,
+    "admits": 4312,
+    "admit_rate": 0.38,
+    "enrolled": 832
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 32747,
+    "admits": 8637,
+    "admit_rate": 0.26,
+    "enrolled": 1642
+  },
+  {
+    "campus": "UCSB",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 10522,
+    "admits": 2819,
+    "admit_rate": 0.27,
+    "enrolled": 373
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 12000,
+    "admits": 3216,
+    "admit_rate": 0.27,
+    "enrolled": 416
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 455,
+    "admits": 132,
+    "admit_rate": 0.29,
+    "enrolled": 25
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 9821,
+    "admits": 1006,
+    "admit_rate": 0.1,
+    "enrolled": 144
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 10685,
+    "admits": 1919,
+    "admit_rate": 0.18,
+    "enrolled": 300
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 20642,
+    "admits": 6975,
+    "admit_rate": 0.34,
+    "enrolled": 1140
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5160,
+    "admits": 1164,
+    "admit_rate": 0.23,
+    "enrolled": 238
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 11634,
+    "admits": 4596,
+    "admit_rate": 0.4,
+    "enrolled": 801
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 31658,
+    "admits": 8844,
+    "admit_rate": 0.28,
+    "enrolled": 1546
+  },
+  {
+    "campus": "UCSB",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 8816,
+    "admits": 2952,
+    "admit_rate": 0.33,
+    "enrolled": 434
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 11707,
+    "admits": 3292,
+    "admit_rate": 0.28,
+    "enrolled": 315
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 435,
+    "admits": 140,
+    "admit_rate": 0.32,
+    "enrolled": 37
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 8560,
+    "admits": 1470,
+    "admit_rate": 0.17,
+    "enrolled": 174
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 11873,
+    "admits": 2445,
+    "admit_rate": 0.21,
+    "enrolled": 337
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 20941,
+    "admits": 8398,
+    "admit_rate": 0.4,
+    "enrolled": 1099
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5201,
+    "admits": 1433,
+    "admit_rate": 0.28,
+    "enrolled": 267
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 12489,
+    "admits": 5914,
+    "admit_rate": 0.47,
+    "enrolled": 767
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 31285,
+    "admits": 10456,
+    "admit_rate": 0.33,
+    "enrolled": 1646
+  },
+  {
+    "campus": "UCSB",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 7768,
+    "admits": 2799,
+    "admit_rate": 0.36,
+    "enrolled": 366
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 10271,
+    "admits": 3619,
+    "admit_rate": 0.35,
+    "enrolled": 384
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 383,
+    "admits": 162,
+    "admit_rate": 0.42,
+    "enrolled": 27
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 5865,
+    "admits": 1989,
+    "admit_rate": 0.34,
+    "enrolled": 182
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 12679,
+    "admits": 2694,
+    "admit_rate": 0.21,
+    "enrolled": 338
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 21225,
+    "admits": 8909,
+    "admit_rate": 0.42,
+    "enrolled": 1065
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 5201,
+    "admits": 1553,
+    "admit_rate": 0.3,
+    "enrolled": 257
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 13760,
+    "admits": 7558,
+    "admit_rate": 0.55,
+    "enrolled": 792
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 33738,
+    "admits": 12720,
+    "admit_rate": 0.38,
+    "enrolled": 1705
+  },
+  {
+    "campus": "UCSB",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 7051,
+    "admits": 2890,
+    "admit_rate": 0.41,
+    "enrolled": 331
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 5167,
+    "admits": 2734,
+    "admit_rate": 0.53,
+    "enrolled": 395
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 3619,
+    "admits": 1642,
+    "admit_rate": 0.45,
+    "enrolled": 156
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 5855,
+    "admits": 3093,
+    "admit_rate": 0.53,
+    "enrolled": 651
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 4004,
+    "admits": 2234,
+    "admit_rate": 0.56,
+    "enrolled": 309
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 10299,
+    "admits": 5432,
+    "admit_rate": 0.53,
+    "enrolled": 700
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 903,
+    "admits": 466,
+    "admit_rate": 0.52,
+    "enrolled": 68
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3442,
+    "admits": 2084,
+    "admit_rate": 0.61,
+    "enrolled": 219
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Public Admin",
+    "applicants": 156,
+    "admits": 66,
+    "admit_rate": 0.42,
+    "enrolled": 6
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 8963,
+    "admits": 4129,
+    "admit_rate": 0.46,
+    "enrolled": 458
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 13047,
+    "admits": 6519,
+    "admit_rate": 0.5,
+    "enrolled": 730
+  },
+  {
+    "campus": "UCSC",
+    "year": 2019,
+    "discipline": "Unknown",
+    "applicants": 92,
+    "admits": 22,
+    "admit_rate": 0.24,
+    "enrolled": 19
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 5190,
+    "admits": 3059,
+    "admit_rate": 0.59,
+    "enrolled": 382
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 5148,
+    "admits": 2982,
+    "admit_rate": 0.58,
+    "enrolled": 258
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 5547,
+    "admits": 4339,
+    "admit_rate": 0.78,
+    "enrolled": 815
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 3312,
+    "admits": 2329,
+    "admit_rate": 0.7,
+    "enrolled": 325
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 12343,
+    "admits": 8157,
+    "admit_rate": 0.66,
+    "enrolled": 951
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 1480,
+    "admits": 932,
+    "admit_rate": 0.63,
+    "enrolled": 108
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3078,
+    "admits": 2266,
+    "admit_rate": 0.74,
+    "enrolled": 223
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Public Admin",
+    "applicants": 178,
+    "admits": 108,
+    "admit_rate": 0.61,
+    "enrolled": 14
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 9025,
+    "admits": 5335,
+    "admit_rate": 0.59,
+    "enrolled": 588
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 9439,
+    "admits": 5896,
+    "admit_rate": 0.62,
+    "enrolled": 515
+  },
+  {
+    "campus": "UCSC",
+    "year": 2020,
+    "discipline": "Unknown",
+    "applicants": 95,
+    "admits": 16,
+    "admit_rate": 0.17,
+    "enrolled": 13
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 5779,
+    "admits": 3398,
+    "admit_rate": 0.59,
+    "enrolled": 409
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 5435,
+    "admits": 2717,
+    "admit_rate": 0.5,
+    "enrolled": 209
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 6472,
+    "admits": 4260,
+    "admit_rate": 0.66,
+    "enrolled": 789
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 361,
+    "admits": 230,
+    "admit_rate": 0.64,
+    "enrolled": 18
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 3785,
+    "admits": 2217,
+    "admit_rate": 0.59,
+    "enrolled": 300
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 12378,
+    "admits": 7790,
+    "admit_rate": 0.63,
+    "enrolled": 863
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 1328,
+    "admits": 785,
+    "admit_rate": 0.59,
+    "enrolled": 105
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2452,
+    "admits": 1625,
+    "admit_rate": 0.66,
+    "enrolled": 147
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Public Admin",
+    "applicants": 203,
+    "admits": 105,
+    "admit_rate": 0.52,
+    "enrolled": 10
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 10902,
+    "admits": 5950,
+    "admit_rate": 0.55,
+    "enrolled": 706
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 11629,
+    "admits": 6570,
+    "admit_rate": 0.56,
+    "enrolled": 621
+  },
+  {
+    "campus": "UCSC",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 1081,
+    "admits": 605,
+    "admit_rate": 0.56,
+    "enrolled": 10
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 6359,
+    "admits": 2697,
+    "admit_rate": 0.42,
+    "enrolled": 314
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 6201,
+    "admits": 2425,
+    "admit_rate": 0.39,
+    "enrolled": 190
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 6923,
+    "admits": 3879,
+    "admit_rate": 0.56,
+    "enrolled": 821
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 362,
+    "admits": 183,
+    "admit_rate": 0.51,
+    "enrolled": 16
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 3685,
+    "admits": 1688,
+    "admit_rate": 0.46,
+    "enrolled": 228
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 12859,
+    "admits": 6718,
+    "admit_rate": 0.52,
+    "enrolled": 757
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 1493,
+    "admits": 746,
+    "admit_rate": 0.5,
+    "enrolled": 90
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2395,
+    "admits": 1221,
+    "admit_rate": 0.51,
+    "enrolled": 129
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Public Admin",
+    "applicants": 204,
+    "admits": 95,
+    "admit_rate": 0.47,
+    "enrolled": 13
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 11319,
+    "admits": 4965,
+    "admit_rate": 0.44,
+    "enrolled": 616
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 11721,
+    "admits": 5126,
+    "admit_rate": 0.44,
+    "enrolled": 531
+  },
+  {
+    "campus": "UCSC",
+    "year": 2022,
+    "discipline": "Unknown",
+    "applicants": 2491,
+    "admits": 1181,
+    "admit_rate": 0.47,
+    "enrolled": 154
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 7205,
+    "admits": 4180,
+    "admit_rate": 0.58,
+    "enrolled": 390
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 6356,
+    "admits": 3574,
+    "admit_rate": 0.56,
+    "enrolled": 252
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 6596,
+    "admits": 3901,
+    "admit_rate": 0.59,
+    "enrolled": 562
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 410,
+    "admits": 278,
+    "admit_rate": 0.68,
+    "enrolled": 30
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 4426,
+    "admits": 2939,
+    "admit_rate": 0.66,
+    "enrolled": 411
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 12510,
+    "admits": 8621,
+    "admit_rate": 0.69,
+    "enrolled": 921
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Other Health Science",
+    "applicants": 72,
+    "admits": 70,
+    "admit_rate": 0.97,
+    "enrolled": 56
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 1779,
+    "admits": 1288,
+    "admit_rate": 0.72,
+    "enrolled": 166
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2818,
+    "admits": 1980,
+    "admit_rate": 0.7,
+    "enrolled": 155
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Public Admin",
+    "applicants": 190,
+    "admits": 106,
+    "admit_rate": 0.56,
+    "enrolled": 8
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 11536,
+    "admits": 6989,
+    "admit_rate": 0.61,
+    "enrolled": 709
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 11576,
+    "admits": 7160,
+    "admit_rate": 0.62,
+    "enrolled": 645
+  },
+  {
+    "campus": "UCSC",
+    "year": 2023,
+    "discipline": "Unknown",
+    "applicants": 3371,
+    "admits": 1968,
+    "admit_rate": 0.58,
+    "enrolled": 76
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 6946,
+    "admits": 4185,
+    "admit_rate": 0.6,
+    "enrolled": 348
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 6749,
+    "admits": 4067,
+    "admit_rate": 0.6,
+    "enrolled": 252
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 6597,
+    "admits": 4278,
+    "admit_rate": 0.65,
+    "enrolled": 593
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 405,
+    "admits": 287,
+    "admit_rate": 0.71,
+    "enrolled": 18
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 5018,
+    "admits": 3450,
+    "admit_rate": 0.69,
+    "enrolled": 448
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 13774,
+    "admits": 9836,
+    "admit_rate": 0.71,
+    "enrolled": 935
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Other Health Science",
+    "applicants": 59,
+    "admits": 59,
+    "admit_rate": 1.0,
+    "enrolled": 47
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 1925,
+    "admits": 1350,
+    "admit_rate": 0.7,
+    "enrolled": 161
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3313,
+    "admits": 2481,
+    "admit_rate": 0.75,
+    "enrolled": 210
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Public Admin",
+    "applicants": 215,
+    "admits": 114,
+    "admit_rate": 0.53,
+    "enrolled": 10
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 11938,
+    "admits": 7493,
+    "admit_rate": 0.63,
+    "enrolled": 708
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 11117,
+    "admits": 7275,
+    "admit_rate": 0.65,
+    "enrolled": 583
+  },
+  {
+    "campus": "UCSC",
+    "year": 2024,
+    "discipline": "Unknown",
+    "applicants": 3666,
+    "admits": 2311,
+    "admit_rate": 0.63,
+    "enrolled": 70
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 5945,
+    "admits": 4022,
+    "admit_rate": 0.68,
+    "enrolled": 281
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 6725,
+    "admits": 4465,
+    "admit_rate": 0.66,
+    "enrolled": 318
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 5952,
+    "admits": 4725,
+    "admit_rate": 0.79,
+    "enrolled": 566
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 536,
+    "admits": 348,
+    "admit_rate": 0.65,
+    "enrolled": 25
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 5134,
+    "admits": 3961,
+    "admit_rate": 0.77,
+    "enrolled": 495
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 14258,
+    "admits": 10997,
+    "admit_rate": 0.77,
+    "enrolled": 1156
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 3822,
+    "admits": 2939,
+    "admit_rate": 0.77,
+    "enrolled": 705
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3148,
+    "admits": 2506,
+    "admit_rate": 0.8,
+    "enrolled": 211
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Public Admin",
+    "applicants": 192,
+    "admits": 124,
+    "admit_rate": 0.65,
+    "enrolled": 6
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 10831,
+    "admits": 7308,
+    "admit_rate": 0.67,
+    "enrolled": 275
+  },
+  {
+    "campus": "UCSC",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 9848,
+    "admits": 6727,
+    "admit_rate": 0.68,
+    "enrolled": 559
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Architecture",
+    "applicants": 249,
+    "admits": 40,
+    "admit_rate": 0.16,
+    "enrolled": 8
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Arts & Humanities",
+    "applicants": 5493,
+    "admits": 1523,
+    "admit_rate": 0.28,
+    "enrolled": 196
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Business",
+    "applicants": 535,
+    "admits": 173,
+    "admit_rate": 0.32,
+    "enrolled": 30
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Computer Science",
+    "applicants": 6500,
+    "admits": 1517,
+    "admit_rate": 0.23,
+    "enrolled": 352
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Education",
+    "applicants": 189,
+    "admits": 65,
+    "admit_rate": 0.34,
+    "enrolled": 13
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Engineering",
+    "applicants": 10585,
+    "admits": 3128,
+    "admit_rate": 0.3,
+    "enrolled": 700
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Life Sciences",
+    "applicants": 19005,
+    "admits": 6736,
+    "admit_rate": 0.35,
+    "enrolled": 1445
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Other Health Science",
+    "applicants": 404,
+    "admits": 160,
+    "admit_rate": 0.4,
+    "enrolled": 33
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 8086,
+    "admits": 2639,
+    "admit_rate": 0.33,
+    "enrolled": 616
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10317,
+    "admits": 4106,
+    "admit_rate": 0.4,
+    "enrolled": 843
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Public Health",
+    "applicants": 1203,
+    "admits": 272,
+    "admit_rate": 0.23,
+    "enrolled": 52
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Social Sciences",
+    "applicants": 19090,
+    "admits": 4800,
+    "admit_rate": 0.25,
+    "enrolled": 822
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Undeclared",
+    "applicants": 15597,
+    "admits": 5626,
+    "admit_rate": 0.36,
+    "enrolled": 826
+  },
+  {
+    "campus": "UCSD",
+    "year": 2019,
+    "discipline": "Unknown",
+    "applicants": 1871,
+    "admits": 415,
+    "admit_rate": 0.22,
+    "enrolled": 87
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Architecture",
+    "applicants": 358,
+    "admits": 72,
+    "admit_rate": 0.2,
+    "enrolled": 15
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Arts & Humanities",
+    "applicants": 5383,
+    "admits": 1803,
+    "admit_rate": 0.33,
+    "enrolled": 262
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Business",
+    "applicants": 2488,
+    "admits": 774,
+    "admit_rate": 0.31,
+    "enrolled": 95
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Computer Science",
+    "applicants": 6176,
+    "admits": 1512,
+    "admit_rate": 0.24,
+    "enrolled": 342
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Education",
+    "applicants": 789,
+    "admits": 188,
+    "admit_rate": 0.24,
+    "enrolled": 29
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Engineering",
+    "applicants": 10437,
+    "admits": 3828,
+    "admit_rate": 0.37,
+    "enrolled": 922
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Life Sciences",
+    "applicants": 18620,
+    "admits": 7933,
+    "admit_rate": 0.43,
+    "enrolled": 1538
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Other Health Science",
+    "applicants": 513,
+    "admits": 230,
+    "admit_rate": 0.45,
+    "enrolled": 46
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 9785,
+    "admits": 3605,
+    "admit_rate": 0.37,
+    "enrolled": 683
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10179,
+    "admits": 4721,
+    "admit_rate": 0.46,
+    "enrolled": 911
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Public Health",
+    "applicants": 1693,
+    "admits": 466,
+    "admit_rate": 0.28,
+    "enrolled": 80
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Social Sciences",
+    "applicants": 20044,
+    "admits": 6201,
+    "admit_rate": 0.31,
+    "enrolled": 924
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Undeclared",
+    "applicants": 12078,
+    "admits": 4930,
+    "admit_rate": 0.41,
+    "enrolled": 530
+  },
+  {
+    "campus": "UCSD",
+    "year": 2020,
+    "discipline": "Unknown",
+    "applicants": 1519,
+    "admits": 370,
+    "admit_rate": 0.24,
+    "enrolled": 72
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Architecture",
+    "applicants": 568,
+    "admits": 135,
+    "admit_rate": 0.24,
+    "enrolled": 33
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 6348,
+    "admits": 2307,
+    "admit_rate": 0.36,
+    "enrolled": 321
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 916,
+    "admits": 281,
+    "admit_rate": 0.31,
+    "enrolled": 45
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 8281,
+    "admits": 1537,
+    "admit_rate": 0.19,
+    "enrolled": 378
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 850,
+    "admits": 222,
+    "admit_rate": 0.26,
+    "enrolled": 34
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 12068,
+    "admits": 4077,
+    "admit_rate": 0.34,
+    "enrolled": 1010
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 22100,
+    "admits": 8290,
+    "admit_rate": 0.38,
+    "enrolled": 1687
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Other Health Science",
+    "applicants": 358,
+    "admits": 182,
+    "admit_rate": 0.51,
+    "enrolled": 34
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 10678,
+    "admits": 3598,
+    "admit_rate": 0.34,
+    "enrolled": 711
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10768,
+    "admits": 4494,
+    "admit_rate": 0.42,
+    "enrolled": 894
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Public Health",
+    "applicants": 2406,
+    "admits": 762,
+    "admit_rate": 0.32,
+    "enrolled": 126
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 25710,
+    "admits": 7542,
+    "admit_rate": 0.29,
+    "enrolled": 1321
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 15332,
+    "admits": 6672,
+    "admit_rate": 0.44,
+    "enrolled": 860
+  },
+  {
+    "campus": "UCSD",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 2000,
+    "admits": 397,
+    "admit_rate": 0.2,
+    "enrolled": 89
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Architecture",
+    "applicants": 698,
+    "admits": 176,
+    "admit_rate": 0.25,
+    "enrolled": 45
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 7333,
+    "admits": 2550,
+    "admit_rate": 0.35,
+    "enrolled": 512
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 8656,
+    "admits": 1583,
+    "admit_rate": 0.18,
+    "enrolled": 287
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 12389,
+    "admits": 1789,
+    "admit_rate": 0.14,
+    "enrolled": 496
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 912,
+    "admits": 212,
+    "admit_rate": 0.23,
+    "enrolled": 42
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 15582,
+    "admits": 3174,
+    "admit_rate": 0.2,
+    "enrolled": 826
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 23062,
+    "admits": 6131,
+    "admit_rate": 0.27,
+    "enrolled": 1337
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Other Health Science",
+    "applicants": 2465,
+    "admits": 537,
+    "admit_rate": 0.22,
+    "enrolled": 102
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 9737,
+    "admits": 2512,
+    "admit_rate": 0.26,
+    "enrolled": 664
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10058,
+    "admits": 2922,
+    "admit_rate": 0.29,
+    "enrolled": 571
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Public Health",
+    "applicants": 1159,
+    "admits": 179,
+    "admit_rate": 0.15,
+    "enrolled": 27
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 25386,
+    "admits": 5317,
+    "admit_rate": 0.21,
+    "enrolled": 1076
+  },
+  {
+    "campus": "UCSD",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 13760,
+    "admits": 4020,
+    "admit_rate": 0.29,
+    "enrolled": 562
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Architecture",
+    "applicants": 572,
+    "admits": 167,
+    "admit_rate": 0.29,
+    "enrolled": 47
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 7667,
+    "admits": 2387,
+    "admit_rate": 0.31,
+    "enrolled": 419
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 8760,
+    "admits": 1169,
+    "admit_rate": 0.13,
+    "enrolled": 230
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 13729,
+    "admits": 1621,
+    "admit_rate": 0.12,
+    "enrolled": 496
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 821,
+    "admits": 211,
+    "admit_rate": 0.26,
+    "enrolled": 34
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 16709,
+    "admits": 2975,
+    "admit_rate": 0.18,
+    "enrolled": 816
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 22617,
+    "admits": 7516,
+    "admit_rate": 0.33,
+    "enrolled": 1686
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Other Health Science",
+    "applicants": 2510,
+    "admits": 633,
+    "admit_rate": 0.25,
+    "enrolled": 156
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 10581,
+    "admits": 3013,
+    "admit_rate": 0.28,
+    "enrolled": 755
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 10221,
+    "admits": 3287,
+    "admit_rate": 0.32,
+    "enrolled": 641
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Public Health",
+    "applicants": 1205,
+    "admits": 204,
+    "admit_rate": 0.17,
+    "enrolled": 45
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 24562,
+    "admits": 5634,
+    "admit_rate": 0.23,
+    "enrolled": 1150
+  },
+  {
+    "campus": "UCSD",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 10817,
+    "admits": 3237,
+    "admit_rate": 0.3,
+    "enrolled": 530
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Architecture",
+    "applicants": 722,
+    "admits": 189,
+    "admit_rate": 0.26,
+    "enrolled": 47
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 7501,
+    "admits": 2372,
+    "admit_rate": 0.32,
+    "enrolled": 415
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 8727,
+    "admits": 1600,
+    "admit_rate": 0.18,
+    "enrolled": 297
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 12519,
+    "admits": 1666,
+    "admit_rate": 0.13,
+    "enrolled": 479
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 997,
+    "admits": 293,
+    "admit_rate": 0.29,
+    "enrolled": 55
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 18443,
+    "admits": 3102,
+    "admit_rate": 0.17,
+    "enrolled": 797
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 23363,
+    "admits": 8360,
+    "admit_rate": 0.36,
+    "enrolled": 1751
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Other Health Science",
+    "applicants": 2593,
+    "admits": 807,
+    "admit_rate": 0.31,
+    "enrolled": 155
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 10495,
+    "admits": 3162,
+    "admit_rate": 0.3,
+    "enrolled": 654
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 11750,
+    "admits": 4202,
+    "admit_rate": 0.36,
+    "enrolled": 779
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Public Health",
+    "applicants": 1343,
+    "admits": 258,
+    "admit_rate": 0.19,
+    "enrolled": 41
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 25213,
+    "admits": 6069,
+    "admit_rate": 0.24,
+    "enrolled": 1205
+  },
+  {
+    "campus": "UCSD",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 10783,
+    "admits": 3836,
+    "admit_rate": 0.36,
+    "enrolled": 656
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Architecture",
+    "applicants": 495,
+    "admits": 153,
+    "admit_rate": 0.31,
+    "enrolled": 33
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 7812,
+    "admits": 2699,
+    "admit_rate": 0.35,
+    "enrolled": 392
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 9040,
+    "admits": 1937,
+    "admit_rate": 0.21,
+    "enrolled": 341
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 10785,
+    "admits": 2143,
+    "admit_rate": 0.2,
+    "enrolled": 581
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 1100,
+    "admits": 336,
+    "admit_rate": 0.31,
+    "enrolled": 52
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 20205,
+    "admits": 3938,
+    "admit_rate": 0.19,
+    "enrolled": 1074
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 25093,
+    "admits": 8177,
+    "admit_rate": 0.33,
+    "enrolled": 1752
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Other Health Science",
+    "applicants": 2939,
+    "admits": 815,
+    "admit_rate": 0.28,
+    "enrolled": 165
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 10626,
+    "admits": 3246,
+    "admit_rate": 0.31,
+    "enrolled": 660
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 12511,
+    "admits": 4924,
+    "admit_rate": 0.39,
+    "enrolled": 1021
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Public Health",
+    "applicants": 1760,
+    "admits": 305,
+    "admit_rate": 0.17,
+    "enrolled": 44
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 24878,
+    "admits": 6501,
+    "admit_rate": 0.26,
+    "enrolled": 1262
+  },
+  {
+    "campus": "UCSD",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 9433,
+    "admits": 3281,
+    "admit_rate": 0.35,
+    "enrolled": 424
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Arts & Humanities",
+    "applicants": 5070,
+    "admits": 3231,
+    "admit_rate": 0.64,
+    "enrolled": 419
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Business",
+    "applicants": 4168,
+    "admits": 2954,
+    "admit_rate": 0.71,
+    "enrolled": 669
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Computer Science",
+    "applicants": 4166,
+    "admits": 2325,
+    "admit_rate": 0.56,
+    "enrolled": 252
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Education",
+    "applicants": 1172,
+    "admits": 737,
+    "admit_rate": 0.63,
+    "enrolled": 115
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Engineering",
+    "applicants": 6196,
+    "admits": 3941,
+    "admit_rate": 0.64,
+    "enrolled": 585
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Life Sciences",
+    "applicants": 11015,
+    "admits": 7937,
+    "admit_rate": 0.72,
+    "enrolled": 1372
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 249,
+    "admits": 183,
+    "admit_rate": 0.73,
+    "enrolled": 17
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2301,
+    "admits": 1742,
+    "admit_rate": 0.76,
+    "enrolled": 228
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Public Admin",
+    "applicants": 639,
+    "admits": 443,
+    "admit_rate": 0.69,
+    "enrolled": 62
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Social Sciences",
+    "applicants": 12434,
+    "admits": 7311,
+    "admit_rate": 0.59,
+    "enrolled": 932
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Undeclared",
+    "applicants": 5244,
+    "admits": 3610,
+    "admit_rate": 0.69,
+    "enrolled": 530
+  },
+  {
+    "campus": "UCR",
+    "year": 2021,
+    "discipline": "Unknown",
+    "applicants": 23,
+    "admits": 23,
+    "admit_rate": 1.0,
+    "enrolled": 22
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Arts & Humanities",
+    "applicants": 5255,
+    "admits": 3415,
+    "admit_rate": 0.65,
+    "enrolled": 442
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Business",
+    "applicants": 4037,
+    "admits": 2669,
+    "admit_rate": 0.66,
+    "enrolled": 659
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Computer Science",
+    "applicants": 5168,
+    "admits": 2803,
+    "admit_rate": 0.54,
+    "enrolled": 318
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Education",
+    "applicants": 1331,
+    "admits": 877,
+    "admit_rate": 0.66,
+    "enrolled": 110
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Engineering",
+    "applicants": 6844,
+    "admits": 4470,
+    "admit_rate": 0.65,
+    "enrolled": 653
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Life Sciences",
+    "applicants": 10969,
+    "admits": 8426,
+    "admit_rate": 0.77,
+    "enrolled": 1463
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 238,
+    "admits": 189,
+    "admit_rate": 0.79,
+    "enrolled": 10
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2319,
+    "admits": 1673,
+    "admit_rate": 0.72,
+    "enrolled": 206
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Public Admin",
+    "applicants": 712,
+    "admits": 559,
+    "admit_rate": 0.79,
+    "enrolled": 70
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Social Sciences",
+    "applicants": 12907,
+    "admits": 8999,
+    "admit_rate": 0.7,
+    "enrolled": 1150
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Undeclared",
+    "applicants": 4890,
+    "admits": 3469,
+    "admit_rate": 0.71,
+    "enrolled": 478
+  },
+  {
+    "campus": "UCR",
+    "year": 2022,
+    "discipline": "Unknown",
+    "applicants": 14,
+    "admits": 14,
+    "admit_rate": 1.0,
+    "enrolled": 14
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Arts & Humanities",
+    "applicants": 5468,
+    "admits": 3903,
+    "admit_rate": 0.71,
+    "enrolled": 449
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Business",
+    "applicants": 4506,
+    "admits": 3240,
+    "admit_rate": 0.72,
+    "enrolled": 848
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Computer Science",
+    "applicants": 5558,
+    "admits": 2709,
+    "admit_rate": 0.49,
+    "enrolled": 229
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Education",
+    "applicants": 1153,
+    "admits": 748,
+    "admit_rate": 0.65,
+    "enrolled": 100
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Engineering",
+    "applicants": 7776,
+    "admits": 4767,
+    "admit_rate": 0.61,
+    "enrolled": 577
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Life Sciences",
+    "applicants": 11137,
+    "admits": 8548,
+    "admit_rate": 0.77,
+    "enrolled": 1327
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 248,
+    "admits": 203,
+    "admit_rate": 0.82,
+    "enrolled": 19
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2340,
+    "admits": 1880,
+    "admit_rate": 0.8,
+    "enrolled": 209
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Public Admin",
+    "applicants": 714,
+    "admits": 564,
+    "admit_rate": 0.79,
+    "enrolled": 62
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Social Sciences",
+    "applicants": 13834,
+    "admits": 10053,
+    "admit_rate": 0.73,
+    "enrolled": 1275
+  },
+  {
+    "campus": "UCR",
+    "year": 2023,
+    "discipline": "Undeclared",
+    "applicants": 4208,
+    "admits": 3143,
+    "admit_rate": 0.75,
+    "enrolled": 426
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Arts & Humanities",
+    "applicants": 5353,
+    "admits": 4215,
+    "admit_rate": 0.79,
+    "enrolled": 369
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Business",
+    "applicants": 4824,
+    "admits": 3699,
+    "admit_rate": 0.77,
+    "enrolled": 762
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Computer Science",
+    "applicants": 5001,
+    "admits": 2684,
+    "admit_rate": 0.54,
+    "enrolled": 214
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Education",
+    "applicants": 1232,
+    "admits": 934,
+    "admit_rate": 0.76,
+    "enrolled": 113
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Engineering",
+    "applicants": 8486,
+    "admits": 5979,
+    "admit_rate": 0.7,
+    "enrolled": 662
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Life Sciences",
+    "applicants": 11790,
+    "admits": 9697,
+    "admit_rate": 0.82,
+    "enrolled": 1475
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 172,
+    "admits": 149,
+    "admit_rate": 0.87,
+    "enrolled": 5
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 2782,
+    "admits": 2390,
+    "admit_rate": 0.86,
+    "enrolled": 224
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Public Admin",
+    "applicants": 703,
+    "admits": 609,
+    "admit_rate": 0.87,
+    "enrolled": 73
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Social Sciences",
+    "applicants": 13615,
+    "admits": 10681,
+    "admit_rate": 0.78,
+    "enrolled": 1192
+  },
+  {
+    "campus": "UCR",
+    "year": 2024,
+    "discipline": "Undeclared",
+    "applicants": 4089,
+    "admits": 3305,
+    "admit_rate": 0.81,
+    "enrolled": 333
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Arts & Humanities",
+    "applicants": 5364,
+    "admits": 4847,
+    "admit_rate": 0.9,
+    "enrolled": 419
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Business",
+    "applicants": 8228,
+    "admits": 7448,
+    "admit_rate": 0.91,
+    "enrolled": 1116
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Computer Science",
+    "applicants": 5068,
+    "admits": 4111,
+    "admit_rate": 0.81,
+    "enrolled": 236
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Education",
+    "applicants": 1488,
+    "admits": 1284,
+    "admit_rate": 0.86,
+    "enrolled": 167
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Engineering",
+    "applicants": 11480,
+    "admits": 9615,
+    "admit_rate": 0.84,
+    "enrolled": 992
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Life Sciences",
+    "applicants": 15719,
+    "admits": 13023,
+    "admit_rate": 0.83,
+    "enrolled": 1478
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Other/Interdisciplinary",
+    "applicants": 187,
+    "admits": 160,
+    "admit_rate": 0.86,
+    "enrolled": 5
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Physical Sciences/Math",
+    "applicants": 3035,
+    "admits": 2687,
+    "admit_rate": 0.89,
+    "enrolled": 217
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Public Admin",
+    "applicants": 1639,
+    "admits": 1527,
+    "admit_rate": 0.93,
+    "enrolled": 123
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Social Sciences",
+    "applicants": 14902,
+    "admits": 13379,
+    "admit_rate": 0.9,
+    "enrolled": 1499
+  },
+  {
+    "campus": "UCR",
+    "year": 2025,
+    "discipline": "Undeclared",
+    "applicants": 3753,
+    "admits": 3231,
+    "admit_rate": 0.86,
+    "enrolled": 430
+  }
+]

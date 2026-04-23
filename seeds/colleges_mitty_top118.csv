@@ -1,0 +1,118 @@
+ipeds_unitid,name,city,state,url,is_uc
+122755,San Jose State University,San Jose,CA,https://www.sjsu.edu/,false
+122931,Santa Clara University,Santa Clara,CA,https://www.scu.edu/,false
+117946,Loyola Marymount University,Los Angeles,CA,https://www.lmu.edu/,false
+110671,University of California-Riverside,Riverside,CA,https://www.ucr.edu/,true
+110714,University of California-Santa Cruz,Santa Cruz,CA,https://www.ucsc.edu/,true
+104151,Arizona State University Campus Immersion,Tempe,AZ,https://www.asu.edu/,false
+209551,University of Oregon,Eugene,OR,https://www.uoregon.edu/,false
+122409,San Diego State University,San Diego,CA,https://www.sdsu.edu/,false
+236948,University of Washington-Seattle Campus,Seattle,WA,https://www.washington.edu/,false
+110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,CA,https://calpoly.edu/,false
+122612,University of San Francisco,San Francisco,CA,https://www.usfca.edu/,false
+122436,University of San Diego,San Diego,CA,https://www.sandiego.edu/,false
+110583,California State University-Long Beach,Long Beach,CA,https://www.csulb.edu/,false
+110705,University of California-Santa Barbara,Santa Barbara,CA,https://www.ucsb.edu/,true
+167358,Northeastern University,Boston,MA,https://www.northeastern.edu/,false
+243780,Purdue University-Main Campus,West Lafayette,IN,https://www.purdue.edu/,false
+126614,University of Colorado Boulder,Boulder,CO,https://www.colorado.edu/,false
+110565,California State University-Fullerton,Fullerton,CA,https://www.fullerton.edu/,false
+111948,Chapman University,Orange,CA,https://www.chapman.edu/,false
+110644,University of California-Davis,Davis,CA,https://ucdavis.edu/,true
+110529,California State Polytechnic University-Pomona,Pomona,CA,https://www.cpp.edu/,false
+110653,University of California-Irvine,Irvine,CA,https://www.uci.edu/,true
+104179,University of Arizona,Tucson,AZ,https://www.arizona.edu/,false
+209542,Oregon State University,Corvallis,OR,https://oregonstate.edu/,false
+145637,University of Illinois Urbana-Champaign,Champaign,IL,https://www.illinois.edu/,false
+445188,University of California-Merced,Merced,CA,https://ucmerced.edu/,true
+123961,University of Southern California,Los Angeles,CA,https://www.usc.edu/,false
+214777,Pennsylvania State University-Main Campus,University Park,PA,https://www.psu.edu/,false
+164988,Boston University,Boston,MA,https://www.bu.edu/,false
+123554,Saint Mary's College of California,Moraga,CA,https://www.stmarys-ca.edu/,false
+110680,University of California-San Diego,La Jolla,CA,https://www.ucsd.edu/,true
+151351,Indiana University-Bloomington,Bloomington,IN,https://www.indiana.edu/,false
+201645,Case Western Reserve University,Cleveland,OH,https://www.case.edu/,false
+230764,University of Utah,Salt Lake City,UT,https://www.utah.edu/,false
+110662,University of California-Los Angeles,Los Angeles,CA,https://www.ucla.edu/,true
+122597,San Francisco State University,San Francisco,CA,https://www.sfsu.edu/,false
+366711,California State University-San Marcos,San Marcos,CA,https://www.csusm.edu/,false
+146719,Loyola University Chicago,Chicago,IL,https://www.luc.edu/,false
+240444,University of Wisconsin-Madison,Madison,WI,https://www.wisc.edu/,false
+193900,New York University,New York,NY,https://www.nyu.edu/,false
+182290,University of Nevada-Reno,Reno,NV,https://www.unr.edu/,false
+110538,California State University-Chico,Chico,CA,https://www.csuchico.edu/,false
+141574,University of Hawaii at Manoa,Honolulu,HI,https://manoa.hawaii.edu/,false
+120883,University of the Pacific,Stockton,CA,https://www.pacific.edu/,false
+235316,Gonzaga University,Spokane,WA,https://www.gonzaga.edu/,false
+163286,University of Maryland-College Park,College Park,MD,https://www.umd.edu/,false
+228875,Texas Christian University,Fort Worth,TX,https://www.tcu.edu/,false
+170976,University of Michigan-Ann Arbor,Ann Arbor,MI,https://umich.edu/,false
+121150,Pepperdine University,Malibu,CA,https://www.pepperdine.edu/,false
+110635,University of California-Berkeley,Berkeley,CA,https://www.berkeley.edu/,true
+196413,Syracuse University,Syracuse,NY,https://www.syracuse.edu/,false
+409698,California State University-Monterey Bay,Seaside,CA,https://csumb.edu/,false
+215293,University of Pittsburgh-Pittsburgh Campus,Pittsburgh,PA,https://www.pitt.edu/,false
+110574,California State University-East Bay,Hayward,CA,https://www.csueastbay.edu/,false
+110592,California State University-Los Angeles,Los Angeles,CA,https://www.calstatela.edu/,false
+110617,California State University-Sacramento,Sacramento,CA,https://www.csus.edu/,false
+236595,Seattle University,Seattle,WA,https://www.seattleu.edu/,false
+236939,Washington State University,Pullman,WA,https://wsu.edu/,false
+110608,California State University-Northridge,Northridge,CA,https://www.csun.edu/,false
+123572,Sonoma State University,Rohnert Park,CA,https://sonoma.edu/,false
+194824,Rensselaer Polytechnic Institute,Troy,NY,https://www.rpi.edu/,false
+115755,California State Polytechnic University-Humboldt,Arcata,CA,https://www.humboldt.edu/,false
+223232,Baylor University,Waco,TX,https://www.baylor.edu/,false
+126818,Colorado State University-Fort Collins,Fort Collins,CO,https://colostate.edu/,false
+191241,Fordham University,Bronx,NY,https://www.fordham.edu/,false
+171100,Michigan State University,East Lansing,MI,https://www.msu.edu/,false
+174066,University of Minnesota-Twin Cities,Minneapolis,MN,https://twin-cities.umn.edu/,false
+209825,University of Portland,Portland,OR,https://www.up.edu/,false
+211440,Carnegie Mellon University,Pittsburgh,PA,https://www.cmu.edu/,false
+212054,Drexel University,Philadelphia,PA,https://drexel.edu/,false
+186380,Rutgers University-New Brunswick,New Brunswick,NJ,https://newbrunswick.rutgers.edu/,false
+228778,The University of Texas at Austin,Austin,TX,https://www.utexas.edu/,false
+166629,University of Massachusetts-Amherst,Amherst,MA,https://www.umass.edu/,false
+165662,Emerson College,Boston,MA,https://www.emerson.edu/,false
+204796,Ohio State University-Main Campus,Columbus,OH,https://www.osu.edu/,false
+228723,Texas A & M University-College Station,College Station,TX,https://www.tamu.edu/,false
+135726,University of Miami,Coral Gables,FL,https://www.miami.edu/,false
+176017,University of Mississippi,University,MS,https://www.olemiss.edu/,false
+120254,Occidental College,Los Angeles,CA,https://www.oxy.edu/,false
+194310,Pace University,New York,NY,https://www.pace.edu/,false
+228246,Southern Methodist University,Dallas,TX,https://www.smu.edu/,false
+134130,University of Florida,Gainesville,FL,https://www.ufl.edu/,false
+131159,American University,Washington,DC,https://www.american.edu/,false
+144740,DePaul University,Chicago,IL,https://www.depaul.edu/,false
+131469,George Washington University,Washington,DC,https://www.gwu.edu/,false
+139755,Georgia Institute of Technology-Main Campus,Atlanta,GA,https://www.gatech.edu/,false
+199120,University of North Carolina at Chapel Hill,Chapel Hill,NC,https://www.unc.edu/,false
+110413,California Lutheran University,Thousand Oaks,CA,https://www.callutheran.edu/,false
+142115,Boise State University,Boise,ID,https://www.boisestate.edu/,false
+217819,College of Charleston,Charleston,SC,https://www.cofc.edu/,false
+195003,Rochester Institute of Technology,Rochester,NY,https://www.rit.edu/,false
+129020,University of Connecticut,Storrs,CT,https://uconn.edu/,false
+233921,Virginia Polytechnic Institute and State University,Blacksburg,VA,https://www.vt.edu/,false
+110556,California State University-Fresno,Fresno,CA,https://www.fresnostate.edu/,false
+113698,Dominican University of California,San Rafael,CA,https://www.dominican.edu/,false
+121309,Point Loma Nazarene University,San Diego,CA,https://www.pointloma.edu/,false
+164580,Babson College,Wellesley,MA,https://www.babson.edu/,false
+190415,Cornell University,Ithaca,NY,https://www.cornell.edu/,false
+181002,Creighton University,Omaha,NE,https://www.creighton.edu/,false
+139658,Emory University,Atlanta,GA,https://www.emory.edu/,false
+141644,Hawaii Pacific University,Honolulu,HI,https://www.hpu.edu/,false
+162928,Johns Hopkins University,Baltimore,MD,https://www.jhu.edu/,false
+180461,Montana State University,Bozeman,MT,https://www.montana.edu/,false
+209612,Pacific University,Forest Grove,OR,https://www.pacificu.edu/,false
+100751,The University of Alabama,Tuscaloosa,AL,https://www.ua.edu/,false
+127060,University of Denver,Denver,CO,https://www.du.edu/,false
+152080,University of Notre Dame,Notre Dame,IN,https://www.nd.edu/,false
+236328,University of Puget Sound,Tacoma,WA,https://www.pugetsound.edu/,false
+168421,Worcester Polytechnic Institute,Worcester,MA,https://www.wpi.edu/,false
+112260,Claremont McKenna College,Claremont,CA,https://www.cmc.edu/,false
+164924,Boston College,Chestnut Hill,MA,https://www.bc.edu/,false
+129242,Fairfield University,Fairfield,CT,https://fairfield.edu/,false
+131496,Georgetown University,Washington,DC,https://www.georgetown.edu/,false
+209056,Lewis & Clark College,Portland,OR,https://www.lclark.edu/,false
+192864,Marymount Manhattan College,New York,NY,https://www.mmm.edu/,false
+185590,Montclair State University,Montclair,NJ,https://www.montclair.edu/,false
+130943,University of Delaware,Newark,DE,https://www.udel.edu/,false
