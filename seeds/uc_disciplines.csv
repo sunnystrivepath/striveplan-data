@@ -1,0 +1,18 @@
+discipline_slug,label
+architecture,Architecture
+arts_and_humanities,Arts & Humanities
+business,Business
+computer_science,Computer Science
+education,Education
+engineering,Engineering
+life_sciences,Life Sciences
+nursing,Nursing
+other_health_science,Other Health Science
+other_interdisciplinary,Other/Interdisciplinary
+pharmacy,Pharmacy
+physical_sciences_math,Physical Sciences/Math
+public_admin,Public Admin
+public_health,Public Health
+social_sciences,Social Sciences
+undeclared,Undeclared
+unknown,Unknown

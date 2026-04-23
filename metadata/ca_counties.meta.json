@@ -1,0 +1,24 @@
+{
+  "name": "ca_counties",
+  "version": "1.0.0",
+  "description": "All 58 California counties with FIPS codes. The is_bay_area flag marks the 9 Bay Area counties per StrivePath's locked geographic scope (Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma).",
+  "source": {
+    "organization": "US Census Bureau",
+    "url": "https://www.census.gov/library/reference/code-lists/ansi.html",
+    "page": "ANSI/FIPS county codes — California (state 06)",
+    "license": "Public domain (US federal government work)"
+  },
+  "pulled_at": "2026-04-23T14:00:00-07:00",
+  "pulled_by": "Perplexity research",
+  "row_count": 58,
+  "schema_ref": null,
+  "primary_key": ["fips_county_code"],
+  "refresh_cadence": "essentially never (county boundaries are stable)",
+  "columns": {
+    "fips_county_code": "5-digit FIPS code (state + county), zero-padded. California counties are 06001–06115, odd numbers only.",
+    "name": "County name (no 'County' suffix).",
+    "is_bay_area": "Boolean flag. True for the 9 Bay Area counties per StrivePath's locked scope."
+  },
+  "known_issues": [],
+  "notes": "The 9 Bay Area counties: 06001 Alameda, 06013 Contra Costa, 06041 Marin, 06055 Napa, 06075 San Francisco, 06081 San Mateo, 06085 Santa Clara, 06095 Solano, 06097 Sonoma."
+}

@@ -1,0 +1,35 @@
+{
+  "name": "uc_admissions_by_campus_year_discipline",
+  "version": "1.0.0",
+  "description": "UC admissions by campus × academic year × discipline group, 2019–2025. One row per (campus_code, year, discipline_slug). 737 rows. Source: UC Information Center 'Fall admissions by discipline' dataset, rekeyed from UC's published labels to snake_case slugs per DATA_CONTRACT.md §R2.",
+  "source": {
+    "organization": "University of California Office of the President",
+    "url": "https://www.universityofcalifornia.edu/about-us/information-center/admissions-residency-and-ethnicity",
+    "page": "Fall admissions by discipline",
+    "license": "Public data"
+  },
+  "raw_reference": "raw/uc_discipline_trends/2026-04-22.json",
+  "pulled_at": "2026-04-22T14:00:00-07:00",
+  "pulled_by": "Perplexity research",
+  "row_count": 737,
+  "schema_ref": "schemas/uc_admissions_by_campus_year_discipline.schema.json",
+  "primary_key": ["campus_code", "year", "discipline_slug"],
+  "refresh_cadence": "annual (UC refreshes ~November)",
+  "columns": {
+    "campus_code": "UC's 3-letter code. FK to seeds/uc_campuses.csv.",
+    "year": "Academic entering year (2019..2025).",
+    "discipline_slug": "snake_case UC discipline. FK to seeds/uc_disciplines.csv.",
+    "applicants": "Count of first-time freshman applicants in that (campus, year, discipline).",
+    "admits": "Count admitted.",
+    "enrolled": "Count who enrolled (SIR received).",
+    "admit_rate": "Decimal fraction: admits / applicants. 4 decimal places (e.g. 0.1432).",
+    "yield_rate": "Decimal fraction: enrolled / admits. 4 decimal places."
+  },
+  "known_issues": [
+    "Raw source published rates as percentages (0–100). These are converted to decimals (0–1) per DATA_CONTRACT.md §5 Dataset 1 to avoid the '14.32 vs 0.1432' ambiguity.",
+    "Only 24 of 737 raw records shipped a yield_rate; the remaining 713 rows have yield_rate computed from enrolled / admits. All 737 rows have both applicants, admits, and enrolled, so the imputation is deterministic.",
+    "UCM (Merced) has limited discipline breakdowns before 2021.",
+    "Some (campus, year, discipline) combinations with very small admit counts may be suppressed by UC for privacy; those rows are absent from the dataset rather than zero-filled."
+  ],
+  "notes": "Do not merge or rename discipline_slugs in downstream datasets; UC's taxonomy is frozen per DATA_CONTRACT.md §R2."
+}

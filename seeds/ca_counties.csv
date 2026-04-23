@@ -1,0 +1,59 @@
+fips_county_code,name,is_bay_area
+06001,Alameda,true
+06003,Alpine,false
+06005,Amador,false
+06007,Butte,false
+06009,Calaveras,false
+06011,Colusa,false
+06013,Contra Costa,true
+06015,Del Norte,false
+06017,El Dorado,false
+06019,Fresno,false
+06021,Glenn,false
+06023,Humboldt,false
+06025,Imperial,false
+06027,Inyo,false
+06029,Kern,false
+06031,Kings,false
+06033,Lake,false
+06035,Lassen,false
+06037,Los Angeles,false
+06039,Madera,false
+06041,Marin,true
+06043,Mariposa,false
+06045,Mendocino,false
+06047,Merced,false
+06049,Modoc,false
+06051,Mono,false
+06053,Monterey,false
+06055,Napa,true
+06057,Nevada,false
+06059,Orange,false
+06061,Placer,false
+06063,Plumas,false
+06065,Riverside,false
+06067,Sacramento,false
+06069,San Benito,false
+06071,San Bernardino,false
+06073,San Diego,false
+06075,San Francisco,true
+06077,San Joaquin,false
+06079,San Luis Obispo,false
+06081,San Mateo,true
+06083,Santa Barbara,false
+06085,Santa Clara,true
+06087,Santa Cruz,false
+06089,Shasta,false
+06091,Sierra,false
+06093,Siskiyou,false
+06095,Solano,true
+06097,Sonoma,true
+06099,Stanislaus,false
+06101,Sutter,false
+06103,Tehama,false
+06105,Trinity,false
+06107,Tulare,false
+06109,Tuolumne,false
+06111,Ventura,false
+06113,Yolo,false
+06115,Yuba,false

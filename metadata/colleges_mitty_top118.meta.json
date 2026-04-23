@@ -1,0 +1,36 @@
+{
+  "name": "colleges_mitty_top118",
+  "version": "1.0.0",
+  "description": "Colleges with ≥4 acceptances in the Archbishop Mitty Class of 2025 school profile. This is StrivePlan's canonical college seed. Originally 118 in the source profile; 117 are US institutions (keyed by IPEDS UNITID) and 1 (University of British Columbia) is Canadian and excluded — see known_issues.",
+  "source": {
+    "organization": "Archbishop Mitty High School",
+    "url": "https://www.mitty.com/assets/files/academics/schoolprofile.pdf",
+    "page": "2025-26 School Profile — Class of 2025 acceptances",
+    "license": "Public data (published school profile)"
+  },
+  "id_source": {
+    "organization": "National Center for Education Statistics (NCES)",
+    "url": "https://nces.ed.gov/ipeds/use-the-data",
+    "page": "IPEDS Directory Information (HD2023)",
+    "license": "Public data (US federal government work)"
+  },
+  "pulled_at": "2026-04-23T14:00:00-07:00",
+  "pulled_by": "Perplexity research",
+  "row_count": 117,
+  "schema_ref": "schemas/colleges_mitty_top118.schema.json",
+  "primary_key": ["ipeds_unitid"],
+  "refresh_cadence": "annual (when Mitty publishes the next school profile)",
+  "columns": {
+    "ipeds_unitid": "IPEDS 6-digit UNITID from NCES HD2023. Stable across years.",
+    "name": "Official IPEDS institution name (INSTNM).",
+    "city": "Primary campus city from IPEDS.",
+    "state": "2-letter USPS state abbreviation from IPEDS.",
+    "url": "Institution's primary web address from IPEDS.",
+    "is_uc": "Boolean; true for the 9 UC campuses. Verified against seeds/uc_campuses.csv."
+  },
+  "known_issues": [
+    "Schema currently requires exactly 118 rows (minItems=maxItems=118). Actual row count is 117 because The University of British Columbia is Canadian and has no IPEDS UNITID. Two resolution options for StrivePlan engineering to pick: (a) loosen schema to minItems=117 and add a separate international_colleges seed for UBC, or (b) keep Mitty list at 117 US-only rows and document UBC elsewhere. PR recommends option (a).",
+    "IPEDS 2023 lists the main Arizona State University Tempe campus as 'Arizona State University Campus Immersion' (a recent administrative rename). UNITID 104151 is stable and unchanged."
+  ],
+  "notes": "Mitty's profile uses common names (e.g. 'CSU Long Beach'); the name column stores the canonical IPEDS name (e.g. 'California State University-Long Beach'). Use ipeds_unitid for joins, not name."
+}

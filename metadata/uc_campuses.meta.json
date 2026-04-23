@@ -1,0 +1,25 @@
+{
+  "name": "uc_campuses",
+  "version": "1.0.0",
+  "description": "The 9 University of California undergraduate campuses, keyed by UC's own 3-letter campus code. IPEDS UNITID included for cross-referencing with the colleges_mitty_top118 seed (all 9 UCs also appear there).",
+  "source": {
+    "organization": "University of California Office of the President",
+    "url": "https://www.universityofcalifornia.edu/about-us/campuses",
+    "page": "UC Campuses",
+    "license": "Public data"
+  },
+  "pulled_at": "2026-04-23T14:00:00-07:00",
+  "pulled_by": "Perplexity research",
+  "row_count": 9,
+  "schema_ref": null,
+  "primary_key": ["campus_code"],
+  "refresh_cadence": "rare (new campus ~1 per generation)",
+  "columns": {
+    "campus_code": "UC's official 3-letter campus code (UCB, UCLA, UCSD, UCD, UCI, UCSB, UCSC, UCR, UCM).",
+    "name": "Official UC campus name.",
+    "city": "Primary campus city.",
+    "founded": "Year the campus was founded as a UC."
+  },
+  "known_issues": [],
+  "notes": "UCM (Merced) opened in 2005 and has limited discipline breakdowns before 2021 in the uc_discipline_trends dataset."
+}

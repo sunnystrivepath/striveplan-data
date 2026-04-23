@@ -1,0 +1,26 @@
+{
+  "name": "uc_disciplines",
+  "version": "1.0.0",
+  "description": "UC's published discipline groups used in the UC Information Center's admissions-by-discipline reporting. 17 groups (NOT 11 as originally estimated in DATA_CONTRACT.md §R2) — UC publishes finer-grained buckets than expected. Seeded exactly as UC publishes them; no editorial collapsing.",
+  "source": {
+    "organization": "University of California Office of the President",
+    "url": "https://www.universityofcalifornia.edu/about-us/information-center/admissions-residency-and-ethnicity",
+    "page": "Fall admissions by discipline",
+    "license": "Public data"
+  },
+  "pulled_at": "2026-04-22T14:00:00-07:00",
+  "pulled_by": "Perplexity research",
+  "row_count": 17,
+  "schema_ref": null,
+  "primary_key": ["discipline_slug"],
+  "refresh_cadence": "annual (changes when UC revises its categorization)",
+  "columns": {
+    "discipline_slug": "snake_case of UC's published label.",
+    "label": "UC's published label (human-readable)."
+  },
+  "known_issues": [
+    "Contract estimated 11 groups; actual UC publication is 17. 'unknown' and 'undeclared' are both preserved as UC distinguishes them in reporting.",
+    "'other_interdisciplinary' is kept distinct from 'other_health_science' per UC's published taxonomy."
+  ],
+  "notes": "Do NOT merge these slugs in derived datasets. Editorial rollups (STEM vs humanities, etc.) belong in dashboard code, not in data."
+}
